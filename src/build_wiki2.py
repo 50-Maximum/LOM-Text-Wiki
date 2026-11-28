@@ -3048,7 +3048,20 @@ SYS_NEXT_CN = {
 def next_cn(nx):
     return SYS_NEXT_CN.get(nx or "", (scenes.get(nx or "", {}) or {}).get("title") or (nx or ""))
 
-def choice_rows(scs):
+def _nz_opt(t):
+    return re.sub(r"\s+", "", (t or "")).replace("妳", "你").replace("祢", "你").replace("牠", "它")
+
+
+BSEQ = {}
+try:
+    for _bs, _bq, _bt in c.execute("select script,seq,text from branch_nodes "
+                                   "where kind in ('choose','dice')"):
+        BSEQ.setdefault((_bs, _nz_opt(_bt)), []).append(int(_bq or 0))
+except Exception:
+    BSEQ = {}
+
+
+def choice_rows(scs, wins=None):
     out = []
     _seen_blk = set()
     for s in scs[:6]:
@@ -3148,7 +3161,57 @@ def choice_rows(scs):
                             "scene": scenes.get(s, {}).get("title") or s,
                             "free": 0 if _ncond else 1,
                             "options": opts})
+    # 事件页按事件行段裁剪：同一剧本里有多个事件时，不让选项互相串门
+    if wins:
+        _keep = []
+        for _b in out:
+            _sc = _b.get("script") or ""
+            _w = wins.get(_sc)
+            if not _w:
+                _keep.append(_b)
+                continue
+            _lo, _hi = _w
+            _opts = []
+            for _o in _b.get("options") or []:
+                _qs = BSEQ.get((_sc, _nz_opt(_o.get("text")))) or []
+                if not _qs:
+                    if len(_EVT_STARTS.get(_sc, ())) <= 1:
+                        _opts.append(_o)
+                    continue
+                if any(_lo <= _q < _hi for _q in _qs):
+                    _opts.append(_o)
+            if _opts:
+                _b2 = dict(_b)
+                _b2["options"] = _opts
+                _keep.append(_b2)
+        out = _keep
     return out
+
+
+# 事件在剧本里的起点：同一剧本多事件时用来划分行段
+_EVT_STARTS = {}
+for _p in pages:
+    if _p[1] != "事件":
+        continue
+    try:
+        _ss0 = json.loads(_p[5] or "[]")
+    except Exception:
+        continue
+    for _x in _ss0:
+        if _x.get("h") != "发生场景":
+            continue
+        for _r in (_x.get("rows") or []):
+            _sc0 = (_r.get("script") or "").strip()
+            if _sc0:
+                _EVT_STARTS.setdefault(_sc0, set()).add(int(_r.get("seq") or 0))
+
+
+def _evt_win(sc, lo):
+    _ss = sorted(_EVT_STARTS.get(sc, {lo}))
+    _lo = 0 if _ss and lo == _ss[0] else lo
+    _nx = [x for x in _ss if x > lo]
+    _hi = _nx[0] if _nx else ((scenes.get(sc, {}) or {}).get("lines") or 10 ** 6) + 1
+    return _lo, _hi
 
 
 if CB or DREAM or TM:
@@ -3166,6 +3229,7 @@ if CB or DREAM or TM:
                 _secs_l = []
             if _secs_l:
                 _scs = []
+                _wins = None
                 if _typ == "场景":
                     _own = _slug.split("/")[-1]
                     if _own in CB or _own in TM:
@@ -3186,7 +3250,15 @@ if CB or DREAM or TM:
                                 if _sc and _sc not in _prim:
                                     _prim.append(_sc)
                     _scs = [x for x in _prim if (x in CB or x in TM)][:3]
-                _cr = choice_rows(_scs)
+                    _wins = {}
+                    for _s4 in _secs_l:
+                        if _s4.get("h") != "发生场景":
+                            continue
+                        for _r4 in (_s4.get("rows") or []):
+                            _sc4 = (_r4.get("script") or "").strip()
+                            if _sc4 in _scs:
+                                _wins[_sc4] = _evt_win(_sc4, int(_r4.get("seq") or 0))
+                _cr = choice_rows(_scs, _wins)
                 if _cr:
                     _secs_l.append({"h": "分支选项", "choice_rows": _cr})
                     # 选项已在「分支选项」表里逐条展开，旧的「分支与后果」只留掷骰行
