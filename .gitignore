@@ -133,3 +133,12 @@ stage/
 *.bak_*
 *.bak[0-9]*
 upload_src/
+# 2026-11-28 同步中间产物
+data/raw_new/
+data/build_new/
+data/diff_new/
+data/wiki_sync.db
+data/manifest_new.json
+_gloss_apply.txt
+_gloss_top.txt
+_sm_build.txt

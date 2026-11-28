@@ -1196,28 +1196,6 @@
 ]
 },
 {
-"from": "ch8_3_1_4_1",
-"n": 2,
-"site": 6,
-"switch": "Ch_8_3_1_4_1_001",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "ch8_3_4_1",
-"type": "branch"
-},
-{
-"results": [
-"2"
-],
-"to": "ch8_5_1",
-"type": "branch"
-}
-]
-},
-{
 "from": "ch5_6_6_2",
 "n": 2,
 "site": 10,
@@ -1251,6 +1229,28 @@
 ],
 "to": "Title",
 "type": "map"
+}
+]
+},
+{
+"from": "ch8_3_1_4_1",
+"n": 2,
+"site": 8,
+"switch": "Ch_8_3_1_4_1_001",
+"targets": [
+{
+"results": [
+"1"
+],
+"to": "ch8_3_4_1",
+"type": "branch"
+},
+{
+"results": [
+"2"
+],
+"to": "ch8_5_1",
+"type": "branch"
 }
 ]
 },
@@ -1873,21 +1873,6 @@
 ]
 },
 {
-"from": "craft_work_510",
-"n": 1,
-"site": 27,
-"switch": "E11000_00",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "Free",
-"type": "scene"
-}
-]
-},
-{
 "from": "craft_work_005",
 "n": 1,
 "site": 28,
@@ -2008,6 +1993,21 @@
 {
 "results": [
 "2"
+],
+"to": "Free",
+"type": "scene"
+}
+]
+},
+{
+"from": "craft_work_510",
+"n": 1,
+"site": 31,
+"switch": "E11000_00",
+"targets": [
+{
+"results": [
+"1"
 ],
 "to": "Free",
 "type": "scene"
@@ -2636,36 +2636,6 @@
 ]
 },
 {
-"from": "craft_work_302",
-"n": 1,
-"site": 55,
-"switch": "E11000_00",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "Free",
-"type": "scene"
-}
-]
-},
-{
-"from": "craft_work_506",
-"n": 1,
-"site": 55,
-"switch": "E11000_00",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "Free",
-"type": "scene"
-}
-]
-},
-{
 "from": "ch6_7_3_1",
 "n": 1,
 "site": 4,
@@ -2930,6 +2900,21 @@
 ],
 "to": "meeting_option_704_02_02_05",
 "type": "story"
+}
+]
+},
+{
+"from": "craft_work_302",
+"n": 1,
+"site": 69,
+"switch": "E11000_00",
+"targets": [
+{
+"results": [
+"1"
+],
+"to": "Free",
+"type": "scene"
 }
 ]
 },
@@ -3291,6 +3276,21 @@
 ]
 },
 {
+"from": "craft_work_506",
+"n": 1,
+"site": 84,
+"switch": "E11000_00",
+"targets": [
+{
+"results": [
+"1"
+],
+"to": "Free",
+"type": "scene"
+}
+]
+},
+{
 "from": "ch3_8_4",
 "n": 1,
 "site": 86,
@@ -3601,21 +3601,6 @@
 ]
 },
 {
-"from": "travel_result_601_904",
-"n": 1,
-"site": 4,
-"switch": "M60010_01",
-"targets": [
-{
-"results": [
-"2"
-],
-"to": "travel_result_601_904_01",
-"type": "story"
-}
-]
-},
-{
 "from": "S2001_01_03",
 "n": 1,
 "site": 27,
@@ -3777,6 +3762,21 @@
 ],
 "to": "Title",
 "type": "map"
+}
+]
+},
+{
+"from": "travel_result_601_904",
+"n": 1,
+"site": 4,
+"switch": "M60010_01",
+"targets": [
+{
+"results": [
+"2"
+],
+"to": "travel_result_601_904_01",
+"type": "story"
 }
 ]
 },
@@ -5734,6 +5734,28 @@
 ]
 },
 {
+"from": "S0703_01",
+"n": 2,
+"site": 211,
+"switch": "M70039_01",
+"targets": [
+{
+"results": [
+"1"
+],
+"to": "Free",
+"type": "scene"
+},
+{
+"results": [
+"2"
+],
+"to": "S0703_01_01",
+"type": "branch"
+}
+]
+},
+{
 "from": "S0802_02_break_start_01",
 "n": 1,
 "site": 240,
@@ -5812,28 +5834,6 @@
 "3"
 ],
 "to": "S2800_01_01",
-"type": "branch"
-}
-]
-},
-{
-"from": "S0703_01",
-"n": 2,
-"site": 211,
-"switch": "M70039_01",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "Free",
-"type": "scene"
-},
-{
-"results": [
-"2"
-],
-"to": "S0703_01_01",
 "type": "branch"
 }
 ]
@@ -6312,6 +6312,21 @@
 ]
 },
 {
+"from": "S0703_01",
+"n": 1,
+"site": 187,
+"switch": "M70015_04",
+"targets": [
+{
+"results": [
+"2"
+],
+"to": "Free",
+"type": "scene"
+}
+]
+},
+{
 "from": "meeting_option_704_01",
 "n": 1,
 "site": 290,
@@ -6361,21 +6376,6 @@
 ],
 "to": "GameOver",
 "type": "ending"
-}
-]
-},
-{
-"from": "S0703_01",
-"n": 1,
-"site": 187,
-"switch": "M70015_04",
-"targets": [
-{
-"results": [
-"2"
-],
-"to": "Free",
-"type": "scene"
 }
 ]
 },
@@ -10363,30 +10363,6 @@
 ]
 },
 {
-"from": "ch5_6_1",
-"n": 2,
-"site": 875,
-"switch": "Ch_5_6_1_005",
-"targets": [
-{
-"results": [
-"1",
-"2",
-"3"
-],
-"to": "ch5_6_1_1",
-"type": "branch"
-},
-{
-"results": [
-"4"
-],
-"to": "ch5_6_2_break_start_01",
-"type": "branch"
-}
-]
-},
-{
 "from": "ch6_9_2_break_start_01",
 "n": 2,
 "site": 955,
@@ -10603,28 +10579,6 @@
 ]
 },
 {
-"from": "ch8_3_1_3_1",
-"n": 2,
-"site": 998,
-"switch": "M40034_01",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "ch8_3_1_3_2",
-"type": "branch"
-},
-{
-"results": [
-"2"
-],
-"to": "ch8_5_1",
-"type": "branch"
-}
-]
-},
-{
 "from": "ch5_4_3",
 "n": 2,
 "site": 993,
@@ -10642,6 +10596,28 @@
 "2"
 ],
 "to": "ch5_4_5",
+"type": "branch"
+}
+]
+},
+{
+"from": "ch8_3_1_3_1",
+"n": 2,
+"site": 1002,
+"switch": "M40034_01",
+"targets": [
+{
+"results": [
+"1"
+],
+"to": "ch8_3_1_3_2",
+"type": "branch"
+},
+{
+"results": [
+"2"
+],
+"to": "ch8_5_1",
 "type": "branch"
 }
 ]
@@ -11075,6 +11051,30 @@
 "4"
 ],
 "to": "ch8_5_3",
+"type": "branch"
+}
+]
+},
+{
+"from": "ch5_6_1",
+"n": 2,
+"site": 1034,
+"switch": "Ch_5_6_1_005",
+"targets": [
+{
+"results": [
+"1",
+"2",
+"3"
+],
+"to": "ch5_6_1_1",
+"type": "branch"
+},
+{
+"results": [
+"4"
+],
+"to": "ch5_6_2_break_start_01",
 "type": "branch"
 }
 ]
@@ -12237,7 +12237,7 @@
 {
 "from": "ch8_3_1_3_1",
 "n": 1,
-"site": 859,
+"site": 863,
 "switch": "M80017_01",
 "targets": [
 {
@@ -12713,22 +12713,6 @@
 ]
 },
 {
-"from": "ch6_8_4",
-"n": 1,
-"site": 814,
-"switch": "Ch_6_8_4_005",
-"targets": [
-{
-"results": [
-"1",
-"2"
-],
-"to": "ch6_9_1",
-"type": "branch"
-}
-]
-},
-{
 "from": "ch3_10_1",
 "n": 1,
 "site": 1539,
@@ -12740,6 +12724,22 @@
 "2"
 ],
 "to": "ch3_10_2",
+"type": "branch"
+}
+]
+},
+{
+"from": "ch6_8_4",
+"n": 1,
+"site": 820,
+"switch": "Ch_6_8_4_005",
+"targets": [
+{
+"results": [
+"1",
+"2"
+],
+"to": "ch6_9_1",
 "type": "branch"
 }
 ]
@@ -12918,28 +12918,6 @@
 ]
 },
 {
-"from": "ch4_6_13",
-"n": 2,
-"site": 1012,
-"switch": "E13001_01",
-"targets": [
-{
-"results": [
-"1"
-],
-"to": "ch4_6_16",
-"type": "branch"
-},
-{
-"results": [
-"2"
-],
-"to": "ch4_6_13_1",
-"type": "story"
-}
-]
-},
-{
 "from": "ch4_7_2_break_start_01",
 "n": 2,
 "site": 1707,
@@ -12959,6 +12937,28 @@
 ],
 "to": "ch4_7_5_1",
 "type": "branch"
+}
+]
+},
+{
+"from": "ch4_6_13",
+"n": 2,
+"site": 1014,
+"switch": "E13001_01",
+"targets": [
+{
+"results": [
+"1"
+],
+"to": "ch4_6_16",
+"type": "branch"
+},
+{
+"results": [
+"2"
+],
+"to": "ch4_6_13_1",
+"type": "story"
 }
 ]
 },
@@ -13395,7 +13395,7 @@
 {
 "from": "ch4_6_13",
 "n": 1,
-"site": 1843,
+"site": 1845,
 "switch": "Ch_4_6_13_016",
 "targets": [
 {
@@ -14733,7 +14733,7 @@
 {
 "from": "ch4_6_13",
 "n": 1,
-"site": 2056,
+"site": 2058,
 "switch": "B00001_00",
 "targets": [
 {
@@ -14816,7 +14816,7 @@
 {
 "from": "S2901_03_01_07",
 "n": 1,
-"site": 3357,
+"site": 3346,
 "switch": "Lover_Girl_006",
 "targets": [
 {
@@ -14831,7 +14831,7 @@
 {
 "from": "S2901_03_01_07",
 "n": 1,
-"site": 3380,
+"site": 3369,
 "switch": "S2900_02_02",
 "targets": [
 {
@@ -15013,7 +15013,7 @@
 {
 "from": "ch8_2_6_7",
 "n": 2,
-"site": 2485,
+"site": 2491,
 "switch": "Ch_8_2_6_7_001",
 "targets": [
 {
@@ -15112,7 +15112,7 @@
 "from": "ch8_1_1_2",
 "n": 2,
 "site": 4726,
-"switch": "Ch_8_1_1_2_010",
+"switch": "S_Kar_GE_60",
 "targets": [
 {
 "results": [
@@ -15148,7 +15148,7 @@
 {
 "from": "ch7_5_2_9",
 "n": 1,
-"site": 4767,
+"site": 4760,
 "switch": "S_Kar_GE_60",
 "targets": [
 {
@@ -15164,7 +15164,7 @@
 {
 "from": "ch6_8_4",
 "n": 2,
-"site": 5018,
+"site": 5024,
 "switch": "M60015_01",
 "targets": [
 {
@@ -15369,7 +15369,7 @@
 {
 "from": "ch6_8_3",
 "n": 2,
-"site": 10115,
+"site": 10117,
 "switch": "Ch_6_8_3_015",
 "targets": [
 {
@@ -21880,7 +21880,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "S0702_01_01",
-"line": 1584,
+"line": 1599,
 "result": "",
 "site": "",
 "switch": "",
@@ -21892,7 +21892,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S0702_01_02",
-"line": 204,
+"line": 206,
 "result": "",
 "site": "",
 "switch": "",
@@ -21976,7 +21976,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "S0703_01",
-"line": 248,
+"line": 244,
 "result": "1",
 "site": 211,
 "switch": "M70039_01",
@@ -21988,7 +21988,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S0703_01",
-"line": 290,
+"line": 286,
 "result": "2",
 "site": 211,
 "switch": "M70039_01",
@@ -22000,7 +22000,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "S0703_01",
-"line": 313,
+"line": 305,
 "result": "2",
 "site": 187,
 "switch": "M70015_04",
@@ -22012,7 +22012,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S0703_01",
-"line": 333,
+"line": 325,
 "result": "2",
 "site": 124,
 "switch": "M60071_01",
@@ -22024,7 +22024,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "S0703_01_01",
-"line": 1228,
+"line": 1230,
 "result": "",
 "site": "",
 "switch": "",
@@ -28096,9 +28096,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S2901_03_01_07",
-"line": 3375,
+"line": 3364,
 "result": "1",
-"site": 3357,
+"site": 3346,
 "switch": "Lover_Girl_006",
 "to": "S2901_04_01",
 "type": "branch"
@@ -28108,9 +28108,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S2901_03_01_07",
-"line": 3391,
+"line": 3380,
 "result": "1",
-"site": 3380,
+"site": 3369,
 "switch": "S2900_02_02",
 "to": "S2901_03_01_08",
 "type": "branch"
@@ -28120,9 +28120,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S2901_03_01_07",
-"line": 3414,
+"line": 3403,
 "result": "1",
-"site": 3380,
+"site": 3369,
 "switch": "S2900_02_02",
 "to": "S2901_04_01",
 "type": "branch"
@@ -28132,9 +28132,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S2901_03_01_07",
-"line": 3428,
+"line": 3417,
 "result": "2",
-"site": 3380,
+"site": 3369,
 "switch": "S2900_02_02",
 "to": "S2901_03_01_08",
 "type": "branch"
@@ -28144,9 +28144,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "S2901_03_01_07",
-"line": 4235,
+"line": 4224,
 "result": "2",
-"site": 3380,
+"site": 3369,
 "switch": "S2900_02_02",
 "to": "S2901_04_01",
 "type": "branch"
@@ -34300,7 +34300,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch2_4_1_1",
-"line": 498,
+"line": 500,
 "result": "",
 "site": "",
 "switch": "",
@@ -34348,7 +34348,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch2_4_2_1",
-"line": 144,
+"line": 146,
 "result": "",
 "site": "",
 "switch": "",
@@ -35548,7 +35548,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch2_4_8_1",
-"line": 640,
+"line": 642,
 "result": "",
 "site": "",
 "switch": "",
@@ -42952,9 +42952,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch4_6_13",
-"line": 1787,
+"line": 1789,
 "result": "1",
-"site": 1012,
+"site": 1014,
 "switch": "E13001_01",
 "to": "ch4_6_16",
 "type": "branch"
@@ -42964,9 +42964,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch4_6_13",
-"line": 2004,
+"line": 2006,
 "result": "2",
-"site": 1843,
+"site": 1845,
 "switch": "Ch_4_6_13_016",
 "to": "ch4_6_16",
 "type": "branch"
@@ -42976,9 +42976,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch4_6_13",
-"line": 3248,
+"line": 3250,
 "result": "1",
-"site": 2056,
+"site": 2058,
 "switch": "B00001_00",
 "to": "ch4_6_14",
 "type": "branch"
@@ -42988,9 +42988,9 @@
 "cond_ids": [],
 "fn": "SetCurrentStoryScript",
 "from": "ch4_6_13",
-"line": 3415,
+"line": 3417,
 "result": "2",
-"site": 1012,
+"site": 1014,
 "switch": "E13001_01",
 "to": "ch4_6_13_1",
 "type": "story"
@@ -43000,9 +43000,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch4_6_13",
-"line": 3419,
+"line": 3421,
 "result": "2",
-"site": 1012,
+"site": 1014,
 "switch": "E13001_01",
 "to": "Combat",
 "type": "scene"
@@ -43012,9 +43012,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch4_6_13",
-"line": 4565,
+"line": 4567,
 "result": "2",
-"site": 1012,
+"site": 1014,
 "switch": "E13001_01",
 "to": "ch4_6_15",
 "type": "branch"
@@ -47200,9 +47200,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch5_6_1",
-"line": 955,
+"line": 1114,
 "result": "1",
-"site": 875,
+"site": 1034,
 "switch": "Ch_5_6_1_005",
 "to": "ch5_6_1_1",
 "type": "branch"
@@ -47212,9 +47212,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch5_6_1",
-"line": 988,
+"line": 1147,
 "result": "2",
-"site": 875,
+"site": 1034,
 "switch": "Ch_5_6_1_005",
 "to": "ch5_6_1_1",
 "type": "branch"
@@ -47224,9 +47224,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch5_6_1",
-"line": 1004,
+"line": 1163,
 "result": "3",
-"site": 875,
+"site": 1034,
 "switch": "Ch_5_6_1_005",
 "to": "ch5_6_1_1",
 "type": "branch"
@@ -47236,9 +47236,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch5_6_1",
-"line": 4904,
+"line": 5063,
 "result": "4",
-"site": 875,
+"site": 1034,
 "switch": "Ch_5_6_1_005",
 "to": "ch5_6_2_break_start_01",
 "type": "branch"
@@ -47248,9 +47248,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch5_6_1",
-"line": 4922,
+"line": 5081,
 "result": "4",
-"site": 875,
+"site": 1034,
 "switch": "Ch_5_6_1_005",
 "to": "ch5_6_1_1",
 "type": "branch"
@@ -48376,7 +48376,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch5_6_8_2",
-"line": 1582,
+"line": 1586,
 "result": "",
 "site": "",
 "switch": "",
@@ -49240,7 +49240,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 811,
+"line": 822,
 "result": "",
 "site": "",
 "switch": "",
@@ -49252,7 +49252,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 992,
+"line": 1003,
 "result": "",
 "site": "",
 "switch": "",
@@ -49264,7 +49264,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 1104,
+"line": 1115,
 "result": "",
 "site": "",
 "switch": "",
@@ -49276,7 +49276,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 1509,
+"line": 1520,
 "result": "",
 "site": "",
 "switch": "",
@@ -49288,7 +49288,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 1640,
+"line": 1651,
 "result": "",
 "site": "",
 "switch": "",
@@ -49300,7 +49300,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 1824,
+"line": 1835,
 "result": "",
 "site": "",
 "switch": "",
@@ -49312,7 +49312,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 2003,
+"line": 2014,
 "result": "",
 "site": "",
 "switch": "",
@@ -49324,7 +49324,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_3_5_break_start_01",
-"line": 2028,
+"line": 2039,
 "result": "",
 "site": "",
 "switch": "",
@@ -49336,7 +49336,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_4_1",
-"line": 3004,
+"line": 3002,
 "result": "",
 "site": "",
 "switch": "",
@@ -51604,9 +51604,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_3",
-"line": 10117,
+"line": 10119,
 "result": "1",
-"site": 10115,
+"site": 10117,
 "switch": "Ch_6_8_3_015",
 "to": "ch6_8_4",
 "type": "branch"
@@ -51616,9 +51616,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_3",
-"line": 10337,
+"line": 10339,
 "result": "2",
-"site": 10115,
+"site": 10117,
 "switch": "Ch_6_8_3_015",
 "to": "ch6_8_5",
 "type": "branch"
@@ -51628,9 +51628,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_3",
-"line": 10660,
+"line": 10662,
 "result": "3",
-"site": 10115,
+"site": 10117,
 "switch": "Ch_6_8_3_015",
 "to": "ch6_8_5",
 "type": "branch"
@@ -51640,9 +51640,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_4",
-"line": 1711,
+"line": 1717,
 "result": "1",
-"site": 814,
+"site": 820,
 "switch": "Ch_6_8_4_005",
 "to": "ch6_9_1",
 "type": "branch"
@@ -51652,9 +51652,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_4",
-"line": 4710,
+"line": 4716,
 "result": "2",
-"site": 814,
+"site": 820,
 "switch": "Ch_6_8_4_005",
 "to": "ch6_9_1",
 "type": "branch"
@@ -51664,9 +51664,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_4",
-"line": 5020,
+"line": 5026,
 "result": "1",
-"site": 5018,
+"site": 5024,
 "switch": "M60015_01",
 "to": "ch6_8_6",
 "type": "branch"
@@ -51676,9 +51676,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_4",
-"line": 5392,
+"line": 5398,
 "result": "2",
-"site": 5018,
+"site": 5024,
 "switch": "M60015_01",
 "to": "ch6_8_4_part_2",
 "type": "branch"
@@ -51688,9 +51688,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch6_8_4",
-"line": 6282,
+"line": 6288,
 "result": "2",
-"site": 5018,
+"site": 5024,
 "switch": "M60015_01",
 "to": "ch6_9_1",
 "type": "branch"
@@ -53332,7 +53332,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_2_9",
-"line": 4411,
+"line": 4404,
 "result": "2",
 "site": 3068,
 "switch": "S_Kar_LE_40",
@@ -53344,7 +53344,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_2_9",
-"line": 4550,
+"line": 4543,
 "result": "6",
 "site": 1553,
 "switch": "Ch_7_5_2_9_002",
@@ -53356,9 +53356,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_2_9",
-"line": 4799,
+"line": 4792,
 "result": "1",
-"site": 4767,
+"site": 4760,
 "switch": "S_Kar_GE_60",
 "to": "Title",
 "type": "map"
@@ -53368,9 +53368,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_2_9",
-"line": 4826,
+"line": 4819,
 "result": "2",
-"site": 4767,
+"site": 4760,
 "switch": "S_Kar_GE_60",
 "to": "Title",
 "type": "map"
@@ -53380,7 +53380,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_2_9",
-"line": 5095,
+"line": 5088,
 "result": "8",
 "site": 1553,
 "switch": "Ch_7_5_2_9_002",
@@ -53392,7 +53392,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_2_9",
-"line": 5122,
+"line": 5115,
 "result": "9",
 "site": 1553,
 "switch": "Ch_7_5_2_9_002",
@@ -53644,7 +53644,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch7_5_4_2_2_break_start_01",
-"line": 532,
+"line": 534,
 "result": "",
 "site": "",
 "switch": "",
@@ -54919,7 +54919,7 @@
 "line": 4753,
 "result": "1",
 "site": 4726,
-"switch": "Ch_8_1_1_2_010",
+"switch": "S_Kar_GE_60",
 "to": "ch8_1_1_2_3_1",
 "type": "story"
 },
@@ -54931,7 +54931,7 @@
 "line": 4757,
 "result": "1",
 "site": 4726,
-"switch": "Ch_8_1_1_2_010",
+"switch": "S_Kar_GE_60",
 "to": "Combat",
 "type": "scene"
 },
@@ -54943,7 +54943,7 @@
 "line": 4775,
 "result": "2",
 "site": 4726,
-"switch": "Ch_8_1_1_2_010",
+"switch": "S_Kar_GE_60",
 "to": "ch8_1_1_2_3",
 "type": "story"
 },
@@ -54955,7 +54955,7 @@
 "line": 4779,
 "result": "2",
 "site": 4726,
-"switch": "Ch_8_1_1_2_010",
+"switch": "S_Kar_GE_60",
 "to": "Combat",
 "type": "scene"
 },
@@ -56896,9 +56896,9 @@
 "cond_ids": [],
 "fn": "SetCurrentStoryScript",
 "from": "ch8_2_6_7",
-"line": 3760,
+"line": 3766,
 "result": "1",
-"site": 2485,
+"site": 2491,
 "switch": "Ch_8_2_6_7_001",
 "to": "ch8_2_6_7_1",
 "type": "story"
@@ -56908,9 +56908,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch8_2_6_7",
-"line": 3764,
+"line": 3770,
 "result": "1",
-"site": 2485,
+"site": 2491,
 "switch": "Ch_8_2_6_7_001",
 "to": "Battle",
 "type": "scene"
@@ -56920,9 +56920,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_2_6_7",
-"line": 4401,
+"line": 4407,
 "result": "2",
-"site": 2485,
+"site": 2491,
 "switch": "Ch_8_2_6_7_001",
 "to": "ch8_3_2_1",
 "type": "branch"
@@ -56932,9 +56932,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_2_6_7",
-"line": 4409,
+"line": 4415,
 "result": "3",
-"site": 2485,
+"site": 2491,
 "switch": "Ch_8_2_6_7_001",
 "to": "ch8_3_2_1",
 "type": "branch"
@@ -57316,7 +57316,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_3_1",
-"line": 741,
+"line": 745,
 "result": "2",
 "site": 632,
 "switch": "M40034_01",
@@ -57328,9 +57328,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_3_1",
-"line": 1000,
+"line": 1004,
 "result": "1",
-"site": 998,
+"site": 1002,
 "switch": "M40034_01",
 "to": "ch8_3_1_3_2",
 "type": "branch"
@@ -57340,9 +57340,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_3_1",
-"line": 1282,
+"line": 1286,
 "result": "2",
-"site": 998,
+"site": 1002,
 "switch": "M40034_01",
 "to": "ch8_5_1",
 "type": "branch"
@@ -57352,9 +57352,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_3_1",
-"line": 1443,
+"line": 1447,
 "result": "2",
-"site": 859,
+"site": 863,
 "switch": "M80017_01",
 "to": "ch8_4_1_1",
 "type": "branch"
@@ -57376,9 +57376,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_4_1",
-"line": 11,
+"line": 13,
 "result": "1",
-"site": 6,
+"site": 8,
 "switch": "Ch_8_3_1_4_1_001",
 "to": "ch8_3_4_1",
 "type": "branch"
@@ -57388,9 +57388,9 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_4_1",
-"line": 19,
+"line": 21,
 "result": "2",
-"site": 6,
+"site": 8,
 "switch": "Ch_8_3_1_4_1_001",
 "to": "ch8_5_1",
 "type": "branch"
@@ -57400,7 +57400,7 @@
 "cond_ids": [],
 "fn": "SetNextScript",
 "from": "ch8_3_1_4_1",
-"line": 1495,
+"line": 1497,
 "result": "2",
 "site": 2,
 "switch": "Battle_Result_000",
@@ -59080,7 +59080,7 @@
 "cond_ids": [],
 "fn": "SetCurrentStoryScript",
 "from": "ch8_7_2_1",
-"line": 7146,
+"line": 7230,
 "result": "",
 "site": "",
 "switch": "",
@@ -59092,7 +59092,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "ch8_7_2_1",
-"line": 7150,
+"line": 7234,
 "result": "",
 "site": "",
 "switch": "",
@@ -59344,9 +59344,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "craft_work_302",
-"line": 58,
+"line": 72,
 "result": "1",
-"site": 55,
+"site": 69,
 "switch": "E11000_00",
 "to": "Free",
 "type": "scene"
@@ -59428,9 +59428,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "craft_work_506",
-"line": 58,
+"line": 87,
 "result": "1",
-"site": 55,
+"site": 84,
 "switch": "E11000_00",
 "to": "Free",
 "type": "scene"
@@ -59476,9 +59476,9 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "craft_work_510",
-"line": 30,
+"line": 34,
 "result": "1",
-"site": 27,
+"site": 31,
 "switch": "E11000_00",
 "to": "Free",
 "type": "scene"
@@ -59680,7 +59680,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "door_02_504_01",
-"line": 43,
+"line": 51,
 "result": "",
 "site": "",
 "switch": "",
@@ -68932,7 +68932,7 @@
 "cond_ids": [],
 "fn": "SetCurrentStoryScript",
 "from": "travel_result_601_904",
-"line": 100,
+"line": 108,
 "result": "2",
 "site": 4,
 "switch": "M60010_01",
@@ -68944,7 +68944,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "travel_result_601_904",
-"line": 104,
+"line": 112,
 "result": "2",
 "site": 4,
 "switch": "M60010_01",
@@ -68956,7 +68956,7 @@
 "cond_ids": [],
 "fn": "SetCurrentStoryScript",
 "from": "travel_result_601_904",
-"line": 118,
+"line": 126,
 "result": "2",
 "site": 4,
 "switch": "M60010_01",
@@ -68968,7 +68968,7 @@
 "cond_ids": [],
 "fn": "ChangeScene",
 "from": "travel_result_601_904",
-"line": 124,
+"line": 132,
 "result": "2",
 "site": 4,
 "switch": "M60010_01",
@@ -69931,13 +69931,13 @@
 "chapter": "支线",
 "lines": 37,
 "out": 2,
-"title": "你的智谋"
+"title": "赵活邀叶家兄妹换船"
 },
 "S0003_02_06_01": {
 "chapter": "支线",
 "lines": 34,
 "out": 2,
-"title": "叶大侠下战书约战唐布衣"
+"title": "赵活假扮叶云舟下战书"
 },
 "S0003_02_06_02": {
 "chapter": "支线",
@@ -70063,7 +70063,7 @@
 "chapter": "支线",
 "lines": 62,
 "out": 4,
-"title": "你正在"
+"title": "赵活出门赴约"
 },
 "S0017_01_01": {
 "chapter": "支线",
@@ -70075,7 +70075,7 @@
 "chapter": "支线",
 "lines": 137,
 "out": 8,
-"title": "中毒程度"
+"title": "赵活中毒后众人守夜"
 },
 "S0017_02_01": {
 "chapter": "支线",
@@ -70201,7 +70201,7 @@
 "chapter": "支线",
 "lines": 20,
 "out": 3,
-"title": "龙湘胜后中计"
+"title": "赵活龙湘比武赌约"
 },
 "S0020_02_04": {
 "chapter": "支线",
@@ -70255,7 +70255,7 @@
 "chapter": "支线",
 "lines": 39,
 "out": 1,
-"title": "你的察觉"
+"title": "赵活察觉异常"
 },
 "S0021_03_01": {
 "chapter": "支线",
@@ -70327,13 +70327,13 @@
 "chapter": "支线",
 "lines": 24,
 "out": 3,
-"title": "赵活追捕割包小贼"
+"title": "赵活遇割包小贼"
 },
 "S0023_01_02_01": {
 "chapter": "支线",
 "lines": 94,
 "out": 3,
-"title": "你的抉择"
+"title": "救助路边伤者"
 },
 "S0023_01_03": {
 "chapter": "支线",
@@ -70357,7 +70357,7 @@
 "chapter": "支线",
 "lines": 40,
 "out": 2,
-"title": "龙湘追至赵活避走"
+"title": "龙湘追唐布衣未果"
 },
 "S0023_01_03_04": {
 "chapter": "支线",
@@ -70375,7 +70375,7 @@
 "chapter": "支线",
 "lines": 60,
 "out": 3,
-"title": "弟子的反应"
+"title": "弟子识破冒充者"
 },
 "S0024_01_01": {
 "chapter": "支线",
@@ -70405,43 +70405,43 @@
 "chapter": "支线",
 "lines": 41,
 "out": 5,
-"title": "你的反应"
+"title": "许大鲸横行与赵活的应对"
 },
 "S0026_01_01": {
 "chapter": "支线",
 "lines": 41,
 "out": 7,
-"title": "福韫告状赵活受罚"
+"title": "向许大鲸买秘籍"
 },
 "S0026_01_02": {
 "chapter": "支线",
 "lines": 1,
 "out": 1,
-"title": "赵活捅死许大鲸夺秘籍"
+"title": "杀许大鲸夺秘籍"
 },
 "S0026_01_03": {
 "chapter": "支线",
 "lines": 7,
 "out": 1,
-"title": "福韫联手赵活擒许大鲸"
+"title": "与福韫合力擒许大鲸"
 },
 "S0026_01_04": {
 "chapter": "支线",
 "lines": 19,
 "out": 1,
-"title": "福韫押恶徒上唐门"
+"title": "福韫押许大鲸上唐门"
 },
 "S0026_01_05": {
 "chapter": "支线",
 "lines": 37,
 "out": 1,
-"title": "唐中翎审问许大鲸"
+"title": "唐中鹤审问许大鲸"
 },
 "S0027_01": {
 "chapter": "支线",
 "lines": 109,
 "out": 2,
-"title": "你的下场"
+"title": "叶云裳设局害赵活入狱"
 },
 "S0028_01": {
 "chapter": "支线",
@@ -70471,7 +70471,7 @@
 "chapter": "支线",
 "lines": 90,
 "out": 7,
-"title": "骂段智秀"
+"title": "与叶云舟赴宴起争执"
 },
 "S0028_03": {
 "chapter": "支线",
@@ -70507,7 +70507,7 @@
 "chapter": "支线",
 "lines": 30,
 "out": 1,
-"title": "龙湘学做菜险烧锦香宫"
+"title": "龙湘学做菜闹翻厨房"
 },
 "S0032_01": {
 "chapter": "支线",
@@ -70663,13 +70663,13 @@
 "chapter": "支线",
 "lines": 17,
 "out": 3,
-"title": "赵活挑战峨嵋狄傲"
+"title": "峨嵋狄傲上门比武"
 },
 "S0121_01_01": {
 "chapter": "支线",
 "lines": 34,
 "out": 3,
-"title": "狄傲败走唐门"
+"title": "狄傲唐门比武招亲"
 },
 "S0200_01": {
 "chapter": "支线",
@@ -70837,7 +70837,7 @@
 "chapter": "支线",
 "lines": 142,
 "out": 3,
-"title": "比拼内力"
+"title": "铁冠道人落败坠谷"
 },
 "S0208_02_04": {
 "chapter": "支线",
@@ -70945,7 +70945,7 @@
 "chapter": "支线",
 "lines": 360,
 "out": 11,
-"title": "叶云裳伤发被诊脉"
+"title": "叶云裳伤发就诊"
 },
 "S0208_05_01": {
 "chapter": "支线",
@@ -70993,13 +70993,13 @@
 "chapter": "支线",
 "lines": 36,
 "out": 2,
-"title": "赵活欲纵马追回小师妹"
+"title": "赵活与三师兄议婚事"
 },
 "S0209_01": {
 "chapter": "支线",
 "lines": 114,
 "out": 2,
-"title": "养命丹"
+"title": "叶云裳命危"
 },
 "S0209_01_01": {
 "chapter": "支线",
@@ -71041,7 +71041,7 @@
 "chapter": "支线",
 "lines": 88,
 "out": 1,
-"title": "叶云裳失忆唤兄"
+"title": "叶云裳临终唤兄"
 },
 "S0210_01": {
 "chapter": "支线",
@@ -71083,7 +71083,7 @@
 "chapter": "支线",
 "lines": 63,
 "out": 1,
-"title": "你的领悟"
+"title": "参悟光阴能换酒"
 },
 "S0214_01": {
 "chapter": "支线",
@@ -71101,7 +71101,7 @@
 "chapter": "支线",
 "lines": 12,
 "out": 1,
-"title": "赵活让招南宫浅获胜"
+"title": "赵活与南宫浅比武"
 },
 "S0301_02": {
 "chapter": "支线",
@@ -71191,7 +71191,7 @@
 "chapter": "支线",
 "lines": 17,
 "out": 1,
-"title": "虎战车焚毁鹦鹉出走"
+"title": "鹦鹉闹事焚车毁院"
 },
 "S0401_01": {
 "chapter": "支线",
@@ -71227,7 +71227,7 @@
 "chapter": "支线",
 "lines": 43,
 "out": 1,
-"title": "虞小梅拒赴武林大会"
+"title": "虞小梅假意拒赴武林大会"
 },
 "S0602_01": {
 "chapter": "支线",
@@ -71251,7 +71251,7 @@
 "chapter": "支线",
 "lines": 53,
 "out": 3,
-"title": "赵活教训污吏官兵"
+"title": "赵活与污吏官兵对质"
 },
 "S0604_01": {
 "chapter": "支线",
@@ -71269,7 +71269,7 @@
 "chapter": "支线",
 "lines": 133,
 "out": 9,
-"title": "赵活后山忆旧唱歌"
+"title": "赵活后山忆旧散心"
 },
 "S0701_01_01": {
 "chapter": "支线",
@@ -71311,13 +71311,13 @@
 "chapter": "支线",
 "lines": 250,
 "out": 4,
-"title": "赵活索还小师妹"
+"title": "赵活索还小师妹未果"
 },
 "S0703_01": {
 "chapter": "支线",
 "lines": 13,
 "out": 6,
-"title": "赵活拒见飞石帮主"
+"title": "飞石帮主投帖求见"
 },
 "S0703_01_01": {
 "chapter": "支线",
@@ -71329,7 +71329,7 @@
 "chapter": "支线",
 "lines": 43,
 "out": 1,
-"title": "大娘上门讨说法"
+"title": "大娘馈食助唐门"
 },
 "S0801_02_01": {
 "chapter": "支线",
@@ -71341,7 +71341,7 @@
 "chapter": "支线",
 "lines": 363,
 "out": 1,
-"title": "丹霞子烹军中咸鱼"
+"title": "丹霞子烹咸鱼论军中食事"
 },
 "S0801_02_break_start_01": {
 "chapter": "支线",
@@ -71365,61 +71365,61 @@
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "赵活险胜骨折大师兄"
+"title": "赵活战骨折大师兄"
 },
 "S0802_02_03": {
 "chapter": "支线",
 "lines": 6,
 "out": 1,
-"title": "与龙湘拆解复习妙着"
+"title": "赵活与龙湘切磋"
 },
 "S0802_02_04": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "赵活挑战师父被踹上树"
+"title": "赵活与师父切磋"
 },
 "S0802_02_05": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "赵活胜叶云舟快剑"
+"title": "赵活战叶云舟快剑"
 },
 "S0802_02_06": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "赵活胜南溪七星剑"
+"title": "赵活战南溪七星剑"
 },
 "S0802_02_07": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "青城掌门指点呼吸"
+"title": "赵活战青城掌门"
 },
 "S0802_02_08": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "趁伤战胜解无尘"
+"title": "赵活战骨折解无尘"
 },
 "S0802_02_09": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "峨嵋掌门点拨步法"
+"title": "赵活战峨嵋掌门"
 },
 "S0802_02_10": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "申屠龙试招露杀意"
+"title": "申屠龙试招赵活"
 },
 "S0802_02_11": {
 "chapter": "支线",
 "lines": 2,
 "out": 1,
-"title": "丹霞子败后论兵法"
+"title": "赵活战丹霞子"
 },
 "S0802_02_break_start_01": {
 "chapter": "支线",
@@ -71431,7 +71431,7 @@
 "chapter": "支线",
 "lines": 228,
 "out": 10,
-"title": "你的抉择"
+"title": "三师兄托赵活接待讲经楼来客"
 },
 "S2001_01_01": {
 "chapter": "支线",
@@ -71443,7 +71443,7 @@
 "chapter": "支线",
 "lines": 27,
 "out": 1,
-"title": "赵活揭穿管帐先生"
+"title": "赵活暗杀管帐先生"
 },
 "S2001_01_03": {
 "chapter": "支线",
@@ -71455,7 +71455,7 @@
 "chapter": "支线",
 "lines": 42,
 "out": 3,
-"title": "有礼物吗"
+"title": "赵活下山带回礼物"
 },
 "S2002_01_01": {
 "chapter": "支线",
@@ -71479,7 +71479,7 @@
 "chapter": "支线",
 "lines": 80,
 "out": 5,
-"title": "你泡的茶"
+"title": "为上官萤点合香"
 },
 "S2002_04": {
 "chapter": "支线",
@@ -71503,13 +71503,13 @@
 "chapter": "支线",
 "lines": 10,
 "out": 2,
-"title": "赵活胜师姊遭其告状"
+"title": "赵活与同期师姊比试"
 },
 "S2100_01_03": {
 "chapter": "支线",
 "lines": 6,
 "out": 2,
-"title": "赵活胜唐门入室弟子"
+"title": "赵活与入室师兄比试"
 },
 "S2100_02_01": {
 "chapter": "支线",
@@ -71545,7 +71545,7 @@
 "chapter": "支线",
 "lines": 21,
 "out": 3,
-"title": "赵活诈败让南宫浅"
+"title": "赵活与南宫浅比试"
 },
 "S2200_02_03": {
 "chapter": "支线",
@@ -71575,13 +71575,13 @@
 "chapter": "支线",
 "lines": 23,
 "out": 4,
-"title": "与上官萤比武取胜"
+"title": "赵活与上官萤比武"
 },
 "S2200_03_04": {
 "chapter": "支线",
 "lines": 32,
 "out": 5,
-"title": "瑞笙比试甘拜下风"
+"title": "赵活与瑞笙比试"
 },
 "S2200_03_05": {
 "chapter": "支线",
@@ -71593,7 +71593,7 @@
 "chapter": "支线",
 "lines": 174,
 "out": 18,
-"title": "你的反应"
+"title": "师徒重逢"
 },
 "S2200_04_01": {
 "chapter": "支线",
@@ -71737,7 +71737,7 @@
 "chapter": "支线",
 "lines": 85,
 "out": 1,
-"title": "鹤崖双雄巧遇"
+"title": "小梅鹤崖组建探险队"
 },
 "S2321_01": {
 "chapter": "支线",
@@ -71809,7 +71809,7 @@
 "chapter": "支线",
 "lines": 35,
 "out": 1,
-"title": "虞小梅崆峒论恶人"
+"title": "虞小梅凉亭论恶人"
 },
 "S2321_02_05_04": {
 "chapter": "支线",
@@ -71899,7 +71899,7 @@
 "chapter": "支线",
 "lines": 29,
 "out": 2,
-"title": "赵活崆峒问葡萄"
+"title": "小梅问县主封号来历"
 },
 "S2321_04_02_07": {
 "chapter": "支线",
@@ -72079,7 +72079,7 @@
 "chapter": "支线",
 "lines": 307,
 "out": 1,
-"title": "你的自白"
+"title": "赵活自述行路之苦"
 },
 "S2321_07_02_break_01": {
 "chapter": "支线",
@@ -72103,7 +72103,7 @@
 "chapter": "支线",
 "lines": 78,
 "out": 1,
-"title": "树屋规格"
+"title": "夏侯兰入住树屋"
 },
 "S2500_02": {
 "chapter": "支线",
@@ -72193,7 +72193,7 @@
 "chapter": "支线",
 "lines": 216,
 "out": 0,
-"title": "夏侯兰雪山舞伞思乡"
+"title": "夏侯兰雪山思乡"
 },
 "S2504_02": {
 "chapter": "支线",
@@ -72211,13 +72211,13 @@
 "chapter": "支线",
 "lines": 110,
 "out": 2,
-"title": "夏侯兰的决定"
+"title": "夏侯兰索药"
 },
 "S2504_02_04": {
 "chapter": "支线",
 "lines": 127,
 "out": 3,
-"title": "你的抵抗"
+"title": "夏侯兰传功托付"
 },
 "S2504_02_05": {
 "chapter": "支线",
@@ -72283,7 +72283,7 @@
 "chapter": "支线",
 "lines": 148,
 "out": 7,
-"title": "夏侯兰的抉择"
+"title": "夏侯兰指点赵活武功"
 },
 "S2510_01_01": {
 "chapter": "支线",
@@ -72295,7 +72295,7 @@
 "chapter": "支线",
 "lines": 6,
 "out": 1,
-"title": "赵活失手打死师弟"
+"title": "赵活失手重伤师弟"
 },
 "S2600_01": {
 "chapter": "支线",
@@ -72313,7 +72313,7 @@
 "chapter": "支线",
 "lines": 17,
 "out": 3,
-"title": "赵活自嘲貌丑解围"
+"title": "崆峒弟子讥赵活貌丑"
 },
 "S2600_01_03": {
 "chapter": "支线",
@@ -72367,7 +72367,7 @@
 "chapter": "支线",
 "lines": 50,
 "out": 12,
-"title": "你的追击"
+"title": "追查萧家媳妇之事"
 },
 "S2700_01_01": {
 "chapter": "支线",
@@ -72379,7 +72379,7 @@
 "chapter": "支线",
 "lines": 206,
 "out": 1,
-"title": "煽动的结果"
+"title": "赵活被诬受罚"
 },
 "S2700_02_02": {
 "chapter": "支线",
@@ -72397,13 +72397,13 @@
 "chapter": "支线",
 "lines": 82,
 "out": 6,
-"title": "赵活擒夺魄弟子遇阻"
+"title": "赵活与夺魄弟子对峙"
 },
 "S2700_02_03_02": {
 "chapter": "支线",
 "lines": 9,
 "out": 1,
-"title": "与瑞笙背靠背战夺魄"
+"title": "赵活与夺魄门混战"
 },
 "S2800_01": {
 "chapter": "支线",
@@ -72475,7 +72475,7 @@
 "chapter": "支线",
 "lines": 75,
 "out": 6,
-"title": "瑞笙入牢保颜疆"
+"title": "被囚夺魄门镇魂狱"
 },
 "S2800_03_01": {
 "chapter": "支线",
@@ -72619,7 +72619,7 @@
 "chapter": "支线",
 "lines": 1,
 "out": 2,
-"title": "赵活殴官拒捕逃逸"
+"title": "赵活殴官后的去向"
 },
 "S2901_03_01_04": {
 "chapter": "支线",
@@ -72847,13 +72847,13 @@
 "chapter": "支线",
 "lines": 42,
 "out": 3,
-"title": "赵活疑小梅私会情郎"
+"title": "赵活疑小竹私会情郎"
 },
 "S2915_02": {
 "chapter": "支线",
 "lines": 124,
 "out": 6,
-"title": "逃脱结果"
+"title": "竹师妹忆家"
 },
 "S2915_02_01": {
 "chapter": "支线",
@@ -72865,7 +72865,7 @@
 "chapter": "支线",
 "lines": 38,
 "out": 4,
-"title": "小梅为什么会在这里"
+"title": "虞小梅现身"
 },
 "S2916_01_01": {
 "chapter": "支线",
@@ -72931,7 +72931,7 @@
 "chapter": "支线",
 "lines": 127,
 "out": 1,
-"title": "你的反应"
+"title": "青城剑法松下风之指点"
 },
 "S3002_01": {
 "chapter": "支线",
@@ -72961,13 +72961,13 @@
 "chapter": "支线",
 "lines": 17,
 "out": 1,
-"title": "唐惟元辞别赴青城"
+"title": "唐惟元辞别离青城"
 },
 "S3005_01": {
 "chapter": "支线",
 "lines": 137,
 "out": 2,
-"title": "你的行动"
+"title": "赵活教训叶云裳"
 },
 "S3006_01": {
 "chapter": "支线",
@@ -73015,7 +73015,7 @@
 "chapter": "支线",
 "lines": 14,
 "out": 2,
-"title": "赵活遭同门殴打立誓报仇"
+"title": "赵活遭同门殴打"
 },
 "S8400_02": {
 "chapter": "支线",
@@ -73087,7 +73087,7 @@
 "chapter": "支线",
 "lines": 90,
 "out": 1,
-"title": "来者何人"
+"title": "赵活与师弟闲谈"
 },
 "S9900_01": {
 "chapter": "支线",
@@ -73129,7 +73129,7 @@
 "chapter": "支线",
 "lines": 62,
 "out": 6,
-"title": "你的想法"
+"title": "小师妹檐上练功"
 },
 "S9904_01_03": {
 "chapter": "支线",
@@ -73249,25 +73249,25 @@
 "chapter": "序章",
 "lines": 2,
 "out": 1,
-"title": "赵活力压唐大鲸"
+"title": "赵活与唐大鲸比试"
 },
 "act3_3_2": {
 "chapter": "序章",
 "lines": 2,
 "out": 1,
-"title": "唐衫切磋败赵活"
+"title": "赵活与唐衫比试"
 },
 "act3_3_3": {
 "chapter": "序章",
 "lines": 8,
 "out": 2,
-"title": "虞小梅嘱赵活莫早死"
+"title": "虞小梅试招后调侃赵活"
 },
 "act3_4": {
 "chapter": "序章",
 "lines": 18,
 "out": 3,
-"title": "赵活痛打练功塔师弟"
+"title": "赵活练功塔对战师弟"
 },
 "alchemy_001": {
 "chapter": "其他",
@@ -73351,7 +73351,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 1,
-"title": "小梅炼丹房败赵活"
+"title": "与小梅炼丹房比试"
 },
 "back_001": {
 "chapter": "其他",
@@ -73381,7 +73381,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "赵活点拨小竹武功"
+"title": "小竹请教武功"
 },
 "back_03_503": {
 "chapter": "其他",
@@ -73507,7 +73507,7 @@
 "chapter": "其他",
 "lines": 26,
 "out": 1,
-"title": "叶云裳赠上官萤礼物"
+"title": "上官萤献默铃给上官隼"
 },
 "brith_01_01": {
 "chapter": "其他",
@@ -73633,7 +73633,7 @@
 "chapter": "其他",
 "lines": 31,
 "out": 7,
-"title": "虞小梅放鹤切磋暗器"
+"title": "虞小梅邀赵活切磋"
 },
 "center_girl_03_02": {
 "chapter": "其他",
@@ -73825,25 +73825,25 @@
 "chapter": "第0章",
 "lines": 7,
 "out": 1,
-"title": "与唐升切磋险胜"
+"title": "与唐升切磋对练"
 },
 "ch1_1": {
 "chapter": "第1章",
 "lines": 113,
 "out": 1,
-"title": "招募弟子结果"
+"title": "赵活招募唐门弟子"
 },
 "ch1_1_1": {
 "chapter": "第1章",
 "lines": 62,
 "out": 7,
-"title": "掌门找你的原因"
+"title": "四师兄领赵活往正心堂"
 },
 "ch1_1_2": {
 "chapter": "第1章",
 "lines": 96,
 "out": 2,
-"title": "唐门破例召开全员会议"
+"title": "掌门宣布传位与许婚"
 },
 "ch1_1_break": {
 "chapter": "第1章",
@@ -73867,13 +73867,13 @@
 "chapter": "第1章",
 "lines": 66,
 "out": 3,
-"title": "赵活败阵受辱出走"
+"title": "赵活段考迎战师兄"
 },
 "ch1_2_3": {
 "chapter": "第1章",
 "lines": 51,
 "out": 1,
-"title": "同门赞赵活打赢练功"
+"title": "同门称许与入室落空"
 },
 "ch1_2_4": {
 "chapter": "第1章",
@@ -73897,13 +73897,13 @@
 "chapter": "第2章",
 "lines": 148,
 "out": 1,
-"title": "被采纳的意见是"
+"title": "唐门商议寿礼方案"
 },
 "ch2_2_3_1": {
 "chapter": "第2章",
 "lines": 31,
 "out": 2,
-"title": "赵活临阵欲逃遭拒"
+"title": "三人动身赴夔州"
 },
 "ch2_2_3_1_travel": {
 "chapter": "第2章",
@@ -73963,7 +73963,7 @@
 "chapter": "第2章",
 "lines": 56,
 "out": 3,
-"title": "剪药的结果"
+"title": "炼丹房分药"
 },
 "ch2_2_3_3": {
 "chapter": "第2章",
@@ -73999,7 +73999,7 @@
 "chapter": "第2章",
 "lines": 6,
 "out": 2,
-"title": "赵活反杀谭霸刀"
+"title": "赵活反制谭霸刀"
 },
 "ch2_2_3_4_3": {
 "chapter": "第2章",
@@ -74041,7 +74041,7 @@
 "chapter": "第2章",
 "lines": 21,
 "out": 1,
-"title": "赵活医馆见习遭考"
+"title": "赵活医馆见习行医"
 },
 "ch2_2_3_4_3_break_01_03": {
 "chapter": "第2章",
@@ -74053,7 +74053,7 @@
 "chapter": "第2章",
 "lines": 44,
 "out": 4,
-"title": "赵活渡口巡视遇冷眼"
+"title": "赵活渡口帮工遇海盗"
 },
 "ch2_2_3_4_3_break_01_04_01": {
 "chapter": "第2章",
@@ -74089,7 +74089,7 @@
 "chapter": "第2章",
 "lines": 98,
 "out": 3,
-"title": "唐布衣定苦肉计"
+"title": "唐门商议逼问谭霸刀"
 },
 "ch2_2_4_1": {
 "chapter": "第2章",
@@ -74125,7 +74125,7 @@
 "chapter": "第2章",
 "lines": 70,
 "out": 2,
-"title": "唐门众人会合崆峒"
+"title": "抵达南宫世家与会合众人"
 },
 "ch2_2_5": {
 "chapter": "第2章",
@@ -74137,7 +74137,7 @@
 "chapter": "第2章",
 "lines": 65,
 "out": 1,
-"title": "赵活当众骂王八刀"
+"title": "赵活当众揭穿谭霸刀"
 },
 "ch2_2_5_2": {
 "chapter": "第2章",
@@ -74173,7 +74173,7 @@
 "chapter": "第2章",
 "lines": 143,
 "out": 7,
-"title": "似乎在讨论什么"
+"title": "各派门人席间闲谈"
 },
 "ch2_2_6": {
 "chapter": "第2章",
@@ -74191,7 +74191,7 @@
 "chapter": "第2章",
 "lines": 58,
 "out": 2,
-"title": "上官萤赴唐门贺寿"
+"title": "上官萤现身南宫家宴"
 },
 "ch2_2_6_3": {
 "chapter": "第2章",
@@ -74221,7 +74221,7 @@
 "chapter": "第2章",
 "lines": 88,
 "out": 1,
-"title": "是否会意"
+"title": "江陵归来做回杂役"
 },
 "ch2_3_1": {
 "chapter": "第2章",
@@ -74245,7 +74245,7 @@
 "chapter": "第2章",
 "lines": 83,
 "out": 7,
-"title": "唐升议收外姓弟子"
+"title": "外派弟子入住唐门的早晨"
 },
 "ch2_4_10_1": {
 "chapter": "第2章",
@@ -74263,7 +74263,7 @@
 "chapter": "第2章",
 "lines": 91,
 "out": 1,
-"title": "唐铮踢开全真弟子"
+"title": "唐铮道破盗匪身份并处置"
 },
 "ch2_4_10_3": {
 "chapter": "第2章",
@@ -74281,7 +74281,7 @@
 "chapter": "第2章",
 "lines": 139,
 "out": 3,
-"title": "唐门弟子清早拜师"
+"title": "赵活离唐门另寻落脚处"
 },
 "ch2_4_2_1": {
 "chapter": "第2章",
@@ -74299,7 +74299,7 @@
 "chapter": "第2章",
 "lines": 52,
 "out": 4,
-"title": "赵活客栈点檀香浴"
+"title": "赵活客栈夜浴自问前程"
 },
 "ch2_4_3_break_001": {
 "chapter": "第2章",
@@ -74335,19 +74335,19 @@
 "chapter": "第2章",
 "lines": 192,
 "out": 1,
-"title": "你的反应"
+"title": "龙渊谈尸心丹"
 },
 "ch2_4_5_1_break_start_01": {
 "chapter": "第2章",
 "lines": 101,
 "out": 4,
-"title": "赵活向龙渊问龙湘"
+"title": "龙渊赠赵活秘技与丹方"
 },
 "ch2_4_5_2": {
 "chapter": "第2章",
 "lines": 26,
 "out": 6,
-"title": "龙渊茶楼战千面人魔"
+"title": "龙渊客栈战千面人魔"
 },
 "ch2_4_5_2_1": {
 "chapter": "第2章",
@@ -74371,7 +74371,7 @@
 "chapter": "第2章",
 "lines": 135,
 "out": 4,
-"title": "赵活雇轿骗二人上山"
+"title": "刘颚擒赵活与唐默铃"
 },
 "ch2_4_5_4_2": {
 "chapter": "第2章",
@@ -74389,13 +74389,13 @@
 "chapter": "第2章",
 "lines": 15,
 "out": 4,
-"title": "毒蛇搅局救赵活脱险"
+"title": "赵活遭围攻毒蛇搅局"
 },
 "ch2_4_6_2": {
 "chapter": "第2章",
 "lines": 136,
 "out": 1,
-"title": "赵活假扮全真套话"
+"title": "赵活混入绿林套话"
 },
 "ch2_4_6_2_1": {
 "chapter": "第2章",
@@ -74497,7 +74497,7 @@
 "chapter": "第2章",
 "lines": 36,
 "out": 2,
-"title": "赵活怯战遭逐出大院"
+"title": "赵活认输与二师兄发落"
 },
 "ch2_4_7_3": {
 "chapter": "第2章",
@@ -74515,25 +74515,25 @@
 "chapter": "第2章",
 "lines": 46,
 "out": 2,
-"title": "三师兄的发现"
+"title": "三师兄发现猛火油柜图纸"
 },
 "ch2_4_8_10_1": {
 "chapter": "第2章",
 "lines": 6,
 "out": 1,
-"title": "赵活请缨外出迎敌"
+"title": "赵活奉命外出迎敌"
 },
 "ch2_4_8_11": {
 "chapter": "第2章",
 "lines": 97,
 "out": 3,
-"title": "你的遭遇"
+"title": "赵活夜行遇恶棍"
 },
 "ch2_4_8_2": {
 "chapter": "第2章",
 "lines": 43,
 "out": 1,
-"title": "赵活夜见掌门"
+"title": "赵活争守卫正心堂之责"
 },
 "ch2_4_8_3": {
 "chapter": "第2章",
@@ -74545,7 +74545,7 @@
 "chapter": "第2章",
 "lines": 12,
 "out": 3,
-"title": "唐门弟子偷食嫁祸赵活"
+"title": "唐门弟子偷食逼赵活同吃"
 },
 "ch2_4_8_4_1": {
 "chapter": "第2章",
@@ -74617,7 +74617,7 @@
 "chapter": "第2章",
 "lines": 15,
 "out": 6,
-"title": "六大派夜闯唐门中伏"
+"title": "魔教夜闯唐门中伏"
 },
 "ch2_4_9_2": {
 "chapter": "第2章",
@@ -74701,13 +74701,13 @@
 "chapter": "第2章",
 "lines": 87,
 "out": 3,
-"title": "你的想法"
+"title": "赵活胜铁拳弟子与瑞笙闲谈"
 },
 "ch2_5_3_4_1": {
 "chapter": "第2章",
 "lines": 45,
 "out": 4,
-"title": "在那之前"
+"title": "魏菊致歉并考较赵活武功"
 },
 "ch2_5_3_4_2": {
 "chapter": "第2章",
@@ -74719,7 +74719,7 @@
 "chapter": "第2章",
 "lines": 9,
 "out": 1,
-"title": "魏菊赠赵活三本秘籍"
+"title": "魏菊让赵活再挑秘籍"
 },
 "ch2_5_3_4_4": {
 "chapter": "第2章",
@@ -74797,7 +74797,7 @@
 "chapter": "第2章",
 "lines": 166,
 "out": 6,
-"title": "接下来去哪"
+"title": "唐门弟子离散与赵活的去留"
 },
 "ch2_8_1_1": {
 "chapter": "第2章",
@@ -74839,7 +74839,7 @@
 "chapter": "第3章",
 "lines": 31,
 "out": 3,
-"title": "上官萤大闹唐门"
+"title": "上官萤乱入第三阵"
 },
 "ch3_10_5": {
 "chapter": "第3章",
@@ -74857,7 +74857,7 @@
 "chapter": "第3章",
 "lines": 131,
 "out": 3,
-"title": "挑战者是"
+"title": "魏菊拜见王法王"
 },
 "ch3_11_3": {
 "chapter": "第3章",
@@ -74893,7 +74893,7 @@
 "chapter": "第3章",
 "lines": 142,
 "out": 7,
-"title": "丐帮易主李富贵"
+"title": "丐帮易主与魏菊邀赵活入崆峒"
 },
 "ch3_14_1": {
 "chapter": "第3章",
@@ -74905,7 +74905,7 @@
 "chapter": "第3章",
 "lines": 132,
 "out": 4,
-"title": "南宫深赠粮助唐门"
+"title": "南宫深赠粮与上官萤争执"
 },
 "ch3_15_1": {
 "chapter": "第3章",
@@ -74971,7 +74971,7 @@
 "chapter": "第3章",
 "lines": 56,
 "out": 1,
-"title": "青城钟鼓迎邹掌门"
+"title": "青城异变警钟"
 },
 "ch3_1_2_1": {
 "chapter": "第3章",
@@ -74983,7 +74983,7 @@
 "chapter": "第3章",
 "lines": 39,
 "out": 1,
-"title": "赵活杀龟拳败段智秀"
+"title": "赵活杀龟拳斗段智秀"
 },
 "ch3_1_2_2": {
 "chapter": "第3章",
@@ -75001,7 +75001,7 @@
 "chapter": "第3章",
 "lines": 61,
 "out": 1,
-"title": "唐门弟子请缨求援"
+"title": "赵活往寻叶云裳"
 },
 "ch3_1_4_1": {
 "chapter": "第3章",
@@ -75025,7 +75025,7 @@
 "chapter": "第3章",
 "lines": 71,
 "out": 1,
-"title": "唐芳追查毒香来源"
+"title": "唐芳救治叶云裳"
 },
 "ch3_1_5_1": {
 "chapter": "第3章",
@@ -75049,7 +75049,7 @@
 "chapter": "第3章",
 "lines": 12,
 "out": 1,
-"title": "赵活两败青城高和"
+"title": "赵活与高和子比试"
 },
 "ch3_1_5_2_2": {
 "chapter": "第3章",
@@ -75061,7 +75061,7 @@
 "chapter": "第3章",
 "lines": 36,
 "out": 1,
-"title": "赵活败于青城停风子"
+"title": "赵活与停风子比试"
 },
 "ch3_1_5_3": {
 "chapter": "第3章",
@@ -75091,7 +75091,7 @@
 "chapter": "第3章",
 "lines": 78,
 "out": 4,
-"title": "你的挣扎"
+"title": "演武试艺争花炮"
 },
 "ch3_1_6_4_1": {
 "chapter": "第3章",
@@ -75121,7 +75121,7 @@
 "chapter": "第3章",
 "lines": 151,
 "out": 1,
-"title": "是否携带药材"
+"title": "下山路上：盘缠、药材与去杀之议"
 },
 "ch3_1_7_2": {
 "chapter": "第3章",
@@ -75199,7 +75199,7 @@
 "chapter": "第3章",
 "lines": 45,
 "out": 3,
-"title": "木仙姑拂尘甩赵活下山"
+"title": "木仙姑拦路斗唐门"
 },
 "ch3_1_7_4_3": {
 "chapter": "第3章",
@@ -75307,13 +75307,13 @@
 "chapter": "第3章",
 "lines": 25,
 "out": 4,
-"title": "赵活开方卖万灵油"
+"title": "赵活行医开方遇樊啸天"
 },
 "ch3_2_3_2_2_1": {
 "chapter": "第3章",
 "lines": 15,
 "out": 2,
-"title": "擒获江陵谋逆樊啸天"
+"title": "赵活与樊啸天交手"
 },
 "ch3_2_3_2_2_2": {
 "chapter": "第3章",
@@ -75349,7 +75349,7 @@
 "chapter": "第3章",
 "lines": 6,
 "out": 1,
-"title": "赵活力主踢馆所得上交"
+"title": "踢馆所得如何处置"
 },
 "ch3_2_3_2_5_2": {
 "chapter": "第3章",
@@ -75379,7 +75379,7 @@
 "chapter": "第3章",
 "lines": 65,
 "out": 1,
-"title": "青城长老逐赵活出门"
+"title": "梦中投靠各派碰壁"
 },
 "ch3_3_1_2": {
 "chapter": "第3章",
@@ -75409,7 +75409,7 @@
 "chapter": "第3章",
 "lines": 164,
 "out": 6,
-"title": "你的晚膳"
+"title": "晚膳时的商议"
 },
 "ch3_3_2_1_break_start_02": {
 "chapter": "第3章",
@@ -75427,7 +75427,7 @@
 "chapter": "第3章",
 "lines": 3,
 "out": 1,
-"title": "叶云裳讨要烤竹笋"
+"title": "叶云裳吃烤竹笋"
 },
 "ch3_3_2_2_2": {
 "chapter": "第3章",
@@ -75481,7 +75481,7 @@
 "chapter": "第3章",
 "lines": 53,
 "out": 1,
-"title": "南宫深谢唐门援手"
+"title": "南宫深接见唐门众"
 },
 "ch3_5_3_5": {
 "chapter": "第3章",
@@ -75559,7 +75559,7 @@
 "chapter": "第3章",
 "lines": 2,
 "out": 3,
-"title": "茶坊遭挑衅一笑了之"
+"title": "茶坊遇武林人挑衅"
 },
 "ch3_6_1_01_503_01": {
 "chapter": "第3章",
@@ -75577,7 +75577,7 @@
 "chapter": "第3章",
 "lines": 6,
 "out": 1,
-"title": "赵活斗殴后南宫家解围"
+"title": "斗殴后的处置"
 },
 "ch3_6_1_01_506": {
 "chapter": "第3章",
@@ -75589,7 +75589,7 @@
 "chapter": "第3章",
 "lines": 4,
 "out": 8,
-"title": "赵活被强留看家"
+"title": "赵活请战与留守之择"
 },
 "ch3_6_1_break_start_02": {
 "chapter": "第3章",
@@ -75631,7 +75631,7 @@
 "chapter": "第3章",
 "lines": 19,
 "out": 4,
-"title": "南宫深与赵活切磋认输"
+"title": "南宫深与赵活切磋"
 },
 "ch3_6_3_3_2": {
 "chapter": "第3章",
@@ -75667,7 +75667,7 @@
 "chapter": "第3章",
 "lines": 57,
 "out": 4,
-"title": "赵活闲坐南宫世家遭冷遇"
+"title": "南宫深邀赵活同游"
 },
 "ch3_6_4_3": {
 "chapter": "第3章",
@@ -75739,7 +75739,7 @@
 "chapter": "第3章",
 "lines": 84,
 "out": 1,
-"title": "赵活郁竹夜半打拳"
+"title": "赵活郁竹夜半谈心"
 },
 "ch3_8_3_2": {
 "chapter": "第3章",
@@ -75805,7 +75805,7 @@
 "chapter": "第4章",
 "lines": 67,
 "out": 1,
-"title": "唐门会议流言坐实"
+"title": "唐门议事论正道之辩"
 },
 "ch4_1_2": {
 "chapter": "第4章",
@@ -75817,19 +75817,19 @@
 "chapter": "第4章",
 "lines": 93,
 "out": 1,
-"title": "飞石帮登门叫阵唐门"
+"title": "飞石帮当街叫阵唐门"
 },
 "ch4_2_1": {
 "chapter": "第4章",
 "lines": 67,
 "out": 2,
-"title": "唐铮为掌门请脉开方"
+"title": "掌门苏醒托付后事"
 },
 "ch4_2_2": {
 "chapter": "第4章",
 "lines": 24,
 "out": 4,
-"title": "唐铮命赵活下山召回弟子"
+"title": "唐铮召回游离弟子"
 },
 "ch4_2_3_1": {
 "chapter": "第4章",
@@ -75853,13 +75853,13 @@
 "chapter": "第4章",
 "lines": 22,
 "out": 3,
-"title": "为峨嵋师姐出头遭痛打"
+"title": "为唐门师姐出头斗霍郎"
 },
 "ch4_2_3_5": {
 "chapter": "第4章",
 "lines": 7,
 "out": 1,
-"title": "赵活破唐门峨嵋合击"
+"title": "赵活破霍郎与师姐合击"
 },
 "ch4_2_3_6": {
 "chapter": "第4章",
@@ -75931,7 +75931,7 @@
 "chapter": "第4章",
 "lines": 23,
 "out": 3,
-"title": "唐中翎谢赵活护铃儿"
+"title": "唐中翎致谢与赵活诊出绝脉"
 },
 "ch4_3_8_3": {
 "chapter": "第4章",
@@ -75997,7 +75997,7 @@
 "chapter": "第4章",
 "lines": 221,
 "out": 16,
-"title": "说服"
+"title": "说服唐布衣"
 },
 "ch4_5_4": {
 "chapter": "第4章",
@@ -76027,7 +76027,7 @@
 "chapter": "第4章",
 "lines": 6,
 "out": 2,
-"title": "方震天登门挑战唐布衣"
+"title": "方震天拦路挑战唐布衣"
 },
 "ch4_5_6_2": {
 "chapter": "第4章",
@@ -76039,7 +76039,7 @@
 "chapter": "第4章",
 "lines": 18,
 "out": 1,
-"title": "唐布衣伤愈问朱婶"
+"title": "唐布衣伤愈与赵活论白衣杀人魔"
 },
 "ch4_6_1": {
 "chapter": "第4章",
@@ -76087,13 +76087,13 @@
 "chapter": "第4章",
 "lines": 54,
 "out": 1,
-"title": "金乌上人托付后事"
+"title": "唐布衣救赵活后身故"
 },
 "ch4_6_14": {
 "chapter": "第4章",
 "lines": 44,
 "out": 1,
-"title": "青城炼丹房混战"
+"title": "唐门炼丹房混战"
 },
 "ch4_6_15": {
 "chapter": "第4章",
@@ -76129,7 +76129,7 @@
 "chapter": "第4章",
 "lines": 43,
 "out": 3,
-"title": "赵活清扫唐门遇陷阱"
+"title": "赵活清扫遇泥教二使"
 },
 "ch4_6_4_2_1": {
 "chapter": "第4章",
@@ -76201,7 +76201,7 @@
 "chapter": "第4章",
 "lines": 130,
 "out": 15,
-"title": "怎么办"
+"title": "赵活问金刚神枪指与众人切磋"
 },
 "ch4_7_3_1": {
 "chapter": "第4章",
@@ -76285,7 +76285,7 @@
 "chapter": "第4章",
 "lines": 181,
 "out": 6,
-"title": "你的对手"
+"title": "归途遇袭"
 },
 "ch4_8_7_1": {
 "chapter": "第4章",
@@ -76309,7 +76309,7 @@
 "chapter": "第4章",
 "lines": 2,
 "out": 4,
-"title": "虞小梅夜袭赵活"
+"title": "虞小梅夜袭得手"
 },
 "ch4_8_7_4": {
 "chapter": "第4章",
@@ -76513,7 +76513,7 @@
 "chapter": "第5章",
 "lines": 183,
 "out": 3,
-"title": "叶云裳推醒赵活"
+"title": "唐默铃婚前夜访赵活"
 },
 "ch5_3_1": {
 "chapter": "第5章",
@@ -76561,13 +76561,13 @@
 "chapter": "第5章",
 "lines": 66,
 "out": 2,
-"title": "唐牛回门掌厨设宴"
+"title": "婚宴设席与山下抗敌"
 },
 "ch5_4_4": {
 "chapter": "第5章",
 "lines": 106,
 "out": 2,
-"title": "唐默铃跷课寻师兄"
+"title": "唐默铃逃选婿寻赵活"
 },
 "ch5_4_5": {
 "chapter": "第5章",
@@ -76597,7 +76597,7 @@
 "chapter": "第5章",
 "lines": 42,
 "out": 7,
-"title": "唐惟元议息事宁人"
+"title": "唐惟元议避战与赵活主战"
 },
 "ch5_4_7_1": {
 "chapter": "第5章",
@@ -76639,7 +76639,7 @@
 "chapter": "第5章",
 "lines": 26,
 "out": 3,
-"title": "赵活与颜疆反目对决"
+"title": "赵活过颜疆关追金乌"
 },
 "ch5_4_7_3_4": {
 "chapter": "第5章",
@@ -76651,7 +76651,7 @@
 "chapter": "第5章",
 "lines": 17,
 "out": 3,
-"title": "余麟放行追讨公道"
+"title": "赵活过余麟关追金乌"
 },
 "ch5_4_7_3_6": {
 "chapter": "第5章",
@@ -76681,7 +76681,7 @@
 "chapter": "第5章",
 "lines": 28,
 "out": 2,
-"title": "夏侯兰誓杀金乌上人"
+"title": "夏侯兰领赵活赴崆峒"
 },
 "ch5_4_7_4_2": {
 "chapter": "第5章",
@@ -76729,13 +76729,13 @@
 "chapter": "第5章",
 "lines": 15,
 "out": 1,
-"title": "连闯崆峒四护法诛金乌"
+"title": "赵活大败金乌上人"
 },
 "ch5_4_8_2": {
 "chapter": "第5章",
 "lines": 23,
 "out": 3,
-"title": "赵活力克金乌上人"
+"title": "赵活战金乌上人"
 },
 "ch5_4_8_3": {
 "chapter": "第5章",
@@ -76891,13 +76891,13 @@
 "chapter": "第5章",
 "lines": 249,
 "out": 5,
-"title": "刺客的行为"
+"title": "郁城求援与赵活的抉择"
 },
 "ch5_6_1_1": {
 "chapter": "第5章",
 "lines": 22,
 "out": 1,
-"title": "赵活误击丹霞子"
+"title": "盘问道法将军后送其离开"
 },
 "ch5_6_2_1": {
 "chapter": "第5章",
@@ -76927,7 +76927,7 @@
 "chapter": "第5章",
 "lines": 31,
 "out": 1,
-"title": "丹霞子痛斥魏掌门"
+"title": "丹霞子论魏掌门夺权之谋"
 },
 "ch5_6_2_6": {
 "chapter": "第5章",
@@ -76939,13 +76939,13 @@
 "chapter": "第5章",
 "lines": 9,
 "out": 1,
-"title": "赵活击败丹霞子共饮"
+"title": "赵活与丹霞子切磋"
 },
 "ch5_6_2_7": {
 "chapter": "第5章",
 "lines": 37,
 "out": 2,
-"title": "丹霞子夜谈咒赵活"
+"title": "丹霞子夜赠风刀火剑"
 },
 "ch5_6_2_7_travel": {
 "chapter": "第5章",
@@ -76987,7 +76987,7 @@
 "chapter": "第5章",
 "lines": 137,
 "out": 4,
-"title": "你的使命"
+"title": "丹霞子入崆峒遇夺魄门争执"
 },
 "ch5_6_3_1_1": {
 "chapter": "第5章",
@@ -77041,7 +77041,7 @@
 "chapter": "第5章",
 "lines": 95,
 "out": 1,
-"title": "崆峒弟子溃退回山"
+"title": "崆峒联军溃退商议速战"
 },
 "ch5_6_4_3": {
 "chapter": "第5章",
@@ -77053,7 +77053,7 @@
 "chapter": "第5章",
 "lines": 16,
 "out": 2,
-"title": "勾魂叟盛赞虞小梅暗杀"
+"title": "勾魂叟评虞小梅天分"
 },
 "ch5_6_4_4_2": {
 "chapter": "第5章",
@@ -77065,7 +77065,7 @@
 "chapter": "第5章",
 "lines": 8,
 "out": 1,
-"title": "勾魂叟向二女吐露心声"
+"title": "勾魂叟叹崆峒长老袖手"
 },
 "ch5_6_4_4_4": {
 "chapter": "第5章",
@@ -77095,19 +77095,19 @@
 "chapter": "第5章",
 "lines": 25,
 "out": 2,
-"title": "魏菊否认即兴成诗"
+"title": "魏菊论茶吟诗"
 },
 "ch5_6_5_2_2": {
 "chapter": "第5章",
 "lines": 21,
 "out": 2,
-"title": "虞小梅质问赵活藏身"
+"title": "虞小梅质问赵活为何不现身"
 },
 "ch5_6_5_2_3": {
 "chapter": "第5章",
 "lines": 13,
 "out": 2,
-"title": "郁竹夜近赵活"
+"title": "郁竹近前道歉与赵活相邀"
 },
 "ch5_6_5_2_break_start_01": {
 "chapter": "第5章",
@@ -77125,7 +77125,7 @@
 "chapter": "第5章",
 "lines": 43,
 "out": 2,
-"title": "金乌上人狂言施暴"
+"title": "金乌上人逞凶与丹霞子蓄势"
 },
 "ch5_6_5_5": {
 "chapter": "第5章",
@@ -77149,13 +77149,13 @@
 "chapter": "第5章",
 "lines": 22,
 "out": 1,
-"title": "虞小梅误伤赵活"
+"title": "虞小梅误伤赵活后自责"
 },
 "ch5_6_6_3": {
 "chapter": "第5章",
 "lines": 91,
 "out": 5,
-"title": "虞小梅夜半叩门闲谈"
+"title": "虞小梅夜半叩门吐露真心"
 },
 "ch5_6_6_3_1": {
 "chapter": "第5章",
@@ -77167,7 +77167,7 @@
 "chapter": "第5章",
 "lines": 116,
 "out": 1,
-"title": "赵活约小梅同游"
+"title": "赵活与小梅同游遭金乌追至"
 },
 "ch5_6_7_1": {
 "chapter": "第5章",
@@ -77179,7 +77179,7 @@
 "chapter": "第5章",
 "lines": 58,
 "out": 2,
-"title": "神秘人崆峒挡千军"
+"title": "神秘人相助与童大虫掩护"
 },
 "ch5_6_7_3": {
 "chapter": "第5章",
@@ -77227,13 +77227,13 @@
 "chapter": "第5章",
 "lines": 175,
 "out": 2,
-"title": "赵活赴崆峒寻小梅"
+"title": "赵活探望小梅"
 },
 "ch5_6_8_3_6": {
 "chapter": "第5章",
 "lines": 365,
 "out": 2,
-"title": "此时的丹霞子"
+"title": "崆峒掌派人继承之争"
 },
 "ch5_6_8_3_break_start_01": {
 "chapter": "第5章",
@@ -77245,7 +77245,7 @@
 "chapter": "第6章",
 "lines": 295,
 "out": 5,
-"title": "村民的想法"
+"title": "客栈遭劫与旅人夜话"
 },
 "ch6_10_1_part_2": {
 "chapter": "第6章",
@@ -77263,13 +77263,13 @@
 "chapter": "第6章",
 "lines": 102,
 "out": 6,
-"title": "赌博胜负"
+"title": "众人赌博与生死之约"
 },
 "ch6_10_4": {
 "chapter": "第6章",
 "lines": 178,
 "out": 1,
-"title": "如何回应"
+"title": "赵活与同门夜话"
 },
 "ch6_10_5": {
 "chapter": "第6章",
@@ -77281,7 +77281,7 @@
 "chapter": "第6章",
 "lines": 64,
 "out": 1,
-"title": "唐惟元迟到月会挨训"
+"title": "唐惟元最后一次月会"
 },
 "ch6_1_2": {
 "chapter": "第6章",
@@ -77293,7 +77293,7 @@
 "chapter": "第6章",
 "lines": 164,
 "out": 1,
-"title": "唐门弟子急报掌门失踪"
+"title": "唐门弟子急报官府来访"
 },
 "ch6_2_2_break_start_01": {
 "chapter": "第6章",
@@ -77305,7 +77305,7 @@
 "chapter": "第6章",
 "lines": 53,
 "out": 5,
-"title": "那么人选"
+"title": "武林大会请帖与赴会人选"
 },
 "ch6_2_4": {
 "chapter": "第6章",
@@ -77431,7 +77431,7 @@
 "chapter": "第6章",
 "lines": 230,
 "out": 6,
-"title": "游伴是"
+"title": "锦香宫游伴闲谈"
 },
 "ch6_4_3_2": {
 "chapter": "第6章",
@@ -77491,13 +77491,13 @@
 "chapter": "第6章",
 "lines": 54,
 "out": 1,
-"title": "赵活失手伤郁竹"
+"title": "郁竹败阵吃醋赵活哄"
 },
 "ch6_4_3_3_4": {
 "chapter": "第6章",
 "lines": 33,
 "out": 2,
-"title": "赵活指点锦香弟子"
+"title": "赵活与锦香弟子比武切磋"
 },
 "ch6_4_3_3_4_1": {
 "chapter": "第6章",
@@ -77509,13 +77509,13 @@
 "chapter": "第6章",
 "lines": 96,
 "out": 3,
-"title": "由谁出战"
+"title": "商议由谁出战"
 },
 "ch6_4_3_4_1": {
 "chapter": "第6章",
 "lines": 15,
 "out": 1,
-"title": "单挑胜崆峒掌派人"
+"title": "赵活单挑胜画中仙"
 },
 "ch6_4_3_4_2": {
 "chapter": "第6章",
@@ -77587,13 +77587,13 @@
 "chapter": "第6章",
 "lines": 473,
 "out": 7,
-"title": "唐门弟子议江陵之战"
+"title": "唐门弟子议江陵战事"
 },
 "ch6_5_3": {
 "chapter": "第6章",
 "lines": 237,
 "out": 4,
-"title": "上官隼风雨山开武林大会"
+"title": "上官隼于风雨山召开武林大会"
 },
 "ch6_5_3_1": {
 "chapter": "第6章",
@@ -77611,7 +77611,7 @@
 "chapter": "第6章",
 "lines": 87,
 "out": 4,
-"title": "上官隼重创赵活"
+"title": "赵活与上官隼对决"
 },
 "ch6_5_3_3": {
 "chapter": "第6章",
@@ -77641,13 +77641,13 @@
 "chapter": "第6章",
 "lines": 232,
 "out": 1,
-"title": "向无忧连战群雄"
+"title": "向无忧连战群雄与盟约歃血"
 },
 "ch6_6_2_1": {
 "chapter": "第6章",
 "lines": 3,
 "out": 1,
-"title": "赵活遭同门强灌乖乖水"
+"title": "赵活教训同门后的处置"
 },
 "ch6_6_2_2": {
 "chapter": "第6章",
@@ -77689,13 +77689,13 @@
 "chapter": "第6章",
 "lines": 578,
 "out": 14,
-"title": "赵活论南宫世家"
+"title": "各派议论南宫世家与盟主之位"
 },
 "ch6_7_1": {
 "chapter": "第6章",
 "lines": 544,
 "out": 1,
-"title": "南宫远就任武林盟主"
+"title": "武林大会推举南宫远为盟主"
 },
 "ch6_7_2_break_start_01": {
 "chapter": "第6章",
@@ -77731,19 +77731,19 @@
 "chapter": "第6章",
 "lines": 399,
 "out": 1,
-"title": "赵活讽释明秃头"
+"title": "武林大会混战与廿载情仇"
 },
 "ch6_8_1": {
 "chapter": "第6章",
 "lines": 20,
 "out": 1,
-"title": "温夫人揭穿龙湘身世"
+"title": "龙湘惊问温夫人身份"
 },
 "ch6_8_2_1_1": {
 "chapter": "第6章",
 "lines": 13,
 "out": 1,
-"title": "赵活自责列名单"
+"title": "赵活自责收殓同门"
 },
 "ch6_8_2_1_2": {
 "chapter": "第6章",
@@ -77797,19 +77797,19 @@
 "chapter": "第6章",
 "lines": 166,
 "out": 19,
-"title": "唐门伤亡"
+"title": "锦香宫来使致谢"
 },
 "ch6_8_3": {
 "chapter": "第6章",
 "lines": 385,
 "out": 3,
-"title": "全真派印象"
+"title": "全真派缺席与上官隼的坚持"
 },
 "ch6_8_4": {
 "chapter": "第6章",
 "lines": 233,
 "out": 5,
-"title": "赵活挺身面对公敌"
+"title": "武林大会后唐门的处境"
 },
 "ch6_8_4_1": {
 "chapter": "第6章",
@@ -77875,7 +77875,7 @@
 "chapter": "第7章",
 "lines": 8,
 "out": 3,
-"title": "瑞杏梦中劝赵活归返"
+"title": "瑞杏入梦问赵活去留"
 },
 "ch7_0_2": {
 "chapter": "第7章",
@@ -77887,7 +77887,7 @@
 "chapter": "第7章",
 "lines": 36,
 "out": 2,
-"title": "赵活醒来认丑脸"
+"title": "赵活失忆醒来"
 },
 "ch7_1_2": {
 "chapter": "第7章",
@@ -77911,7 +77911,7 @@
 "chapter": "第7章",
 "lines": 18,
 "out": 2,
-"title": "唐升以三师兄劝留"
+"title": "唐升论弟子去留"
 },
 "ch7_1_3_4": {
 "chapter": "第7章",
@@ -78085,7 +78085,7 @@
 "chapter": "第7章",
 "lines": 33,
 "out": 1,
-"title": "赵活论修罗法王护国"
+"title": "赵活编派三师兄与法王旧事"
 },
 "ch7_5_2_1": {
 "chapter": "第7章",
@@ -78145,7 +78145,7 @@
 "chapter": "第7章",
 "lines": 77,
 "out": 5,
-"title": "龙湘劝赵活离开唐门"
+"title": "赵活邀龙湘同行"
 },
 "ch7_5_2_8_2": {
 "chapter": "第7章",
@@ -78175,7 +78175,7 @@
 "chapter": "第7章",
 "lines": 27,
 "out": 2,
-"title": "赵活投金灭夏覆宋"
+"title": "赵活投金灭夏侵宋"
 },
 "ch7_5_3_1": {
 "chapter": "第7章",
@@ -78199,7 +78199,7 @@
 "chapter": "第7章",
 "lines": 70,
 "out": 2,
-"title": "李富贵诈死诱敌"
+"title": "李富贵闹失踪诱新派"
 },
 "ch7_5_4_2_1": {
 "chapter": "第7章",
@@ -78217,7 +78217,7 @@
 "chapter": "第7章",
 "lines": 21,
 "out": 7,
-"title": "唐惟元择派求援崆峒"
+"title": "唐惟元择派求援"
 },
 "ch7_5_4_3": {
 "chapter": "第7章",
@@ -78265,7 +78265,7 @@
 "chapter": "第7章",
 "lines": 174,
 "out": 3,
-"title": "掌门令牌"
+"title": "掌门令牌与守鸿旧事"
 },
 "ch7_5_4_9": {
 "chapter": "第7章",
@@ -78307,7 +78307,7 @@
 "chapter": "第7章",
 "lines": 38,
 "out": 2,
-"title": "唐惟元阵前倒戈助战"
+"title": "众人陆续参战"
 },
 "ch7_5_5_1_3": {
 "chapter": "第7章",
@@ -78349,13 +78349,13 @@
 "chapter": "第7章",
 "lines": 37,
 "out": 2,
-"title": "唐衫跪山门求见峨嵋"
+"title": "唐衫坐山门诵经求见"
 },
 "ch7_5_5_3_3": {
 "chapter": "第7章",
 "lines": 6,
 "out": 1,
-"title": "唐衫出使峨嵋受挫"
+"title": "唐衫出使峨嵋的波折"
 },
 "ch7_5_5_3_4": {
 "chapter": "第7章",
@@ -78367,7 +78367,7 @@
 "chapter": "第7章",
 "lines": 64,
 "out": 1,
-"title": "唐衫胜后劝赵活保命"
+"title": "唐衫求教忘形篇"
 },
 "ch7_5_5_3_5": {
 "chapter": "第7章",
@@ -78481,7 +78481,7 @@
 "chapter": "第8章",
 "lines": 461,
 "out": 2,
-"title": "弟子出走结果"
+"title": "唐门弟子的去留"
 },
 "ch8_1_1_2": {
 "chapter": "第8章",
@@ -78571,25 +78571,25 @@
 "chapter": "第8章",
 "lines": 274,
 "out": 4,
-"title": "你接下来"
+"title": "外堡疏散与嵩山派来犯之议"
 },
 "ch8_2_1_1": {
 "chapter": "第8章",
 "lines": 37,
 "out": 3,
-"title": "赵活失手重创唐布衣"
+"title": "赵活失手重伤虞小梅"
 },
 "ch8_2_1_2": {
 "chapter": "第8章",
 "lines": 9,
 "out": 1,
-"title": "唐布衣质问赵活行踪"
+"title": "小梅假扮唐布衣归来"
 },
 "ch8_2_2": {
 "chapter": "第8章",
 "lines": 27,
 "out": 1,
-"title": "唐布衣乔装大师兄"
+"title": "真假唐布衣"
 },
 "ch8_2_3": {
 "chapter": "第8章",
@@ -78649,7 +78649,7 @@
 "chapter": "第8章",
 "lines": 17,
 "out": 2,
-"title": "唐衫袭名重建唐门"
+"title": "唐衫上门扬言灭唐门"
 },
 "ch8_2_5_4_1": {
 "chapter": "第8章",
@@ -78667,13 +78667,13 @@
 "chapter": "第8章",
 "lines": 19,
 "out": 4,
-"title": "金乌上人挟虞小梅截杀赵活"
+"title": "金乌上人截杀赵活"
 },
 "ch8_2_5_6_1": {
 "chapter": "第8章",
 "lines": 113,
 "out": 3,
-"title": "小梅的心"
+"title": "崆峒掌派人夫妇的结局"
 },
 "ch8_2_5_6_2": {
 "chapter": "第8章",
@@ -78751,7 +78751,7 @@
 "chapter": "第8章",
 "lines": 33,
 "out": 1,
-"title": "南溪欲出堡斗万里鹏程"
+"title": "击退万里鹏程"
 },
 "ch8_2_6_2_4": {
 "chapter": "第8章",
@@ -78769,7 +78769,7 @@
 "chapter": "第8章",
 "lines": 14,
 "out": 1,
-"title": "夏侯兰负伤退万里鹏程"
+"title": "赵活负伤退万里鹏程"
 },
 "ch8_2_6_2_6": {
 "chapter": "第8章",
@@ -78787,7 +78787,7 @@
 "chapter": "第8章",
 "lines": 10,
 "out": 4,
-"title": "李富贵率飞石帮夹击"
+"title": "李富贵率丐帮夹击"
 },
 "ch8_2_6_3_2": {
 "chapter": "第8章",
@@ -78811,7 +78811,7 @@
 "chapter": "第8章",
 "lines": 18,
 "out": 2,
-"title": "小竹舍身护赵活"
+"title": "小竹上阵护卫赵活"
 },
 "ch8_2_6_4_break_start_01": {
 "chapter": "第8章",
@@ -78859,7 +78859,7 @@
 "chapter": "第8章",
 "lines": 69,
 "out": 1,
-"title": "南宫深劝众人慎言"
+"title": "唐门众人论成败生死"
 },
 "ch8_3_1_1_2": {
 "chapter": "第8章",
@@ -78901,7 +78901,7 @@
 "chapter": "第8章",
 "lines": 34,
 "out": 7,
-"title": "郁竹假扮裂骨魔"
+"title": "郁竹自称裂骨魔退敌"
 },
 "ch8_3_1_3_2": {
 "chapter": "第8章",
@@ -78949,13 +78949,13 @@
 "chapter": "第8章",
 "lines": 62,
 "out": 3,
-"title": "唐升崆峒山遇袭"
+"title": "唐升眉山遇刺脱险"
 },
 "ch8_3_2_2": {
 "chapter": "第8章",
 "lines": 48,
 "out": 6,
-"title": "你的对手"
+"title": "南宫深劝降"
 },
 "ch8_3_2_2_1": {
 "chapter": "第8章",
@@ -78967,13 +78967,13 @@
 "chapter": "第8章",
 "lines": 51,
 "out": 5,
-"title": "南宫深灭唐门"
+"title": "南宫深下杀手"
 },
 "ch8_3_2_2_3": {
 "chapter": "第8章",
 "lines": 75,
 "out": 2,
-"title": "南宫深的反应"
+"title": "南宫深论战衣"
 },
 "ch8_3_2_3_1": {
 "chapter": "第8章",
@@ -78985,7 +78985,7 @@
 "chapter": "第8章",
 "lines": 83,
 "out": 6,
-"title": "赵活误投铁胆退敌"
+"title": "赵活与上官隼交手"
 },
 "ch8_3_2_3_3": {
 "chapter": "第8章",
@@ -78997,7 +78997,7 @@
 "chapter": "第8章",
 "lines": 88,
 "out": 1,
-"title": "赵活醒来随小师妹出走"
+"title": "赵活醒后远走他乡"
 },
 "ch8_4_10_1": {
 "chapter": "第8章",
@@ -79021,7 +79021,7 @@
 "chapter": "第8章",
 "lines": 13,
 "out": 1,
-"title": "叶云裳拧耳追赵活"
+"title": "叶云裳逮赵活拧胸口"
 },
 "ch8_4_11_1_3": {
 "chapter": "第8章",
@@ -79087,7 +79087,7 @@
 "chapter": "第8章",
 "lines": 14,
 "out": 1,
-"title": "西武林盟围剿唐门"
+"title": "武林盟残众拒降死战"
 },
 "ch8_4_3_4": {
 "chapter": "第8章",
@@ -79117,13 +79117,13 @@
 "chapter": "第8章",
 "lines": 27,
 "out": 1,
-"title": "赵活寻小师妹不见"
+"title": "赵活寻找小师妹"
 },
 "ch8_4_8_1": {
 "chapter": "第8章",
 "lines": 85,
 "out": 1,
-"title": "唐布衣追问投喂秘方"
+"title": "唐布衣论九转轮回大法"
 },
 "ch8_4_9_2": {
 "chapter": "第8章",
@@ -79171,7 +79171,7 @@
 "chapter": "第8章",
 "lines": 8,
 "out": 2,
-"title": "唐门迎战崆峒来犯"
+"title": "唐门崆峒联手迎敌"
 },
 "ch8_6_1_2_1": {
 "chapter": "第8章",
@@ -79213,19 +79213,19 @@
 "chapter": "第8章",
 "lines": 188,
 "out": 10,
-"title": "你的反应"
+"title": "武林盟主败后的天下局势"
 },
 "ch8_7_2_1": {
 "chapter": "第8章",
 "lines": 318,
 "out": 2,
-"title": "赵活梦闻说书立志"
+"title": "赵活梦回孩提立志"
 },
 "ch8_7_2_2": {
 "chapter": "第8章",
 "lines": 162,
 "out": 6,
-"title": "瑞笙立誓天下第二"
+"title": "赵活瑞笙决战终局"
 },
 "ch8_7_2_2_1": {
 "chapter": "第8章",
@@ -79363,13 +79363,13 @@
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "赵活制香具遭二师兄征收"
+"title": "赵活制作香具"
 },
 "craft_work_303": {
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "赵活制茶具贱卖当夜壶"
+"title": "赵活制作茶具"
 },
 "craft_work_501": {
 "chapter": "其他",
@@ -79471,7 +79471,7 @@
 "chapter": "其他",
 "lines": 8,
 "out": 4,
-"title": "赵活请李富贵喝饮子"
+"title": "饮子摊前遇李富贵"
 },
 "door_02_507": {
 "chapter": "其他",
@@ -79501,7 +79501,7 @@
 "chapter": "其他",
 "lines": 4,
 "out": 1,
-"title": "放走恶徒反遭辱骂"
+"title": "寻衅者的下场"
 },
 "door_free_103": {
 "chapter": "其他",
@@ -79513,7 +79513,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "唐门弟子吓退锦香宫女"
+"title": "锦香宫女拔剑索战"
 },
 "door_free_104": {
 "chapter": "其他",
@@ -79525,7 +79525,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "武师挑衅遭暗劲毙命"
+"title": "武师挑衅后的处置"
 },
 "door_free_201": {
 "chapter": "其他",
@@ -79537,7 +79537,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "唐门弟子毒打乞丐抢菜"
+"title": "为便宜菜肉与乞丐的纠葛"
 },
 "door_free_301": {
 "chapter": "其他",
@@ -79645,7 +79645,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 1,
-"title": "打劫和尚反被打跑"
+"title": "路遇打劫和尚"
 },
 "door_free_513": {
 "chapter": "其他",
@@ -79711,7 +79711,7 @@
 "chapter": "其他",
 "lines": 4,
 "out": 2,
-"title": "与小梅漫山跑步"
+"title": "小梅邀赵活跑步"
 },
 "door_girl_05": {
 "chapter": "其他",
@@ -79741,7 +79741,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 1,
-"title": "师父拆解武学复习"
+"title": "与师父比试武功"
 },
 "door_girl_05_502": {
 "chapter": "其他",
@@ -79753,7 +79753,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 1,
-"title": "师父心软替赵活搥肩"
+"title": "赵活挨打忍或还手"
 },
 "door_girl_05_503": {
 "chapter": "其他",
@@ -79771,7 +79771,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 1,
-"title": "夏侯兰踹人护徒"
+"title": "赵活迎战好色之徒"
 },
 "door_special_01_01": {
 "chapter": "其他",
@@ -79855,7 +79855,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 0,
-"title": "遭诬陷后反制勒索"
+"title": "遭诬后讨回公道"
 },
 "fish_01_301": {
 "chapter": "其他",
@@ -79939,7 +79939,7 @@
 "chapter": "其他",
 "lines": 4,
 "out": 1,
-"title": "外堡讨债遭打哭诉"
+"title": "外堡讨债收场"
 },
 "fortress_work_201": {
 "chapter": "其他",
@@ -80971,7 +80971,7 @@
 "chapter": "支线",
 "lines": 1,
 "out": 1,
-"title": "游历蜀中花钱饱腹"
+"title": "游历崆峒花钱饱腹"
 },
 "section_01_free_06_01_302": {
 "chapter": "支线",
@@ -81025,7 +81025,7 @@
 "chapter": "支线",
 "lines": 3,
 "out": 1,
-"title": "按律惩盗致残结仇"
+"title": "赵活惩处劫财盗徒"
 },
 "section_01_free_06_02_401": {
 "chapter": "支线",
@@ -81361,7 +81361,7 @@
 "chapter": "支线",
 "lines": 3,
 "out": 1,
-"title": "宰山猪宴请正一道士"
+"title": "宰山猪宴请或变卖"
 },
 "section_02_free_01_02_502": {
 "chapter": "支线",
@@ -81373,7 +81373,7 @@
 "chapter": "支线",
 "lines": 3,
 "out": 1,
-"title": "唐门弟子遭报复灭口"
+"title": "赵活处置误袭江湖人"
 },
 "section_02_free_01_02_901": {
 "chapter": "支线",
@@ -81967,7 +81967,7 @@
 "chapter": "角色线",
 "lines": 34,
 "out": 1,
-"title": "打听的事"
+"title": "四师兄交付药方"
 },
 "talk_brother4_option_02": {
 "chapter": "角色线",
@@ -82015,7 +82015,7 @@
 "chapter": "角色线",
 "lines": 143,
 "out": 5,
-"title": "你的辩解"
+"title": "四师兄评赵活武功不求甚解"
 },
 "talk_brother4_option_02_03_02": {
 "chapter": "角色线",
@@ -82051,7 +82051,7 @@
 "chapter": "角色线",
 "lines": 7,
 "out": 2,
-"title": "赵活夺钱败给四师兄"
+"title": "赵活与四师兄争夺一贯钱"
 },
 "talk_brother4_option_02_06": {
 "chapter": "角色线",
@@ -82087,7 +82087,7 @@
 "chapter": "角色线",
 "lines": 41,
 "out": 1,
-"title": "做什么"
+"title": "夏侯兰忆与大师兄相识"
 },
 "talk_girl5_02": {
 "chapter": "角色线",
@@ -82099,7 +82099,7 @@
 "chapter": "角色线",
 "lines": 69,
 "out": 4,
-"title": "修练成效"
+"title": "夏侯兰授收心之法"
 },
 "talk_girl5_02_02": {
 "chapter": "角色线",
@@ -82183,7 +82183,7 @@
 "chapter": "角色线",
 "lines": 165,
 "out": 0,
-"title": "夏侯兰为赵活说故事"
+"title": "夏侯兰点评赵活武功"
 },
 "talk_girl5_check": {
 "chapter": "角色线",
@@ -82213,7 +82213,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 1,
-"title": "茶客闹事遭劝诫"
+"title": "处置闹事茶客"
 },
 "teashop_work_201": {
 "chapter": "其他",
@@ -82249,7 +82249,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 1,
-"title": "丐帮赖账泼茶"
+"title": "处置赖账丐帮"
 },
 "teashop_work_301": {
 "chapter": "其他",
@@ -82393,7 +82393,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 0,
-"title": "畜牲道余孽伏法"
+"title": "与畜牲道余孽交战"
 },
 "travel_result_310_502": {
 "chapter": "其他",
@@ -82417,7 +82417,7 @@
 "chapter": "其他",
 "lines": 73,
 "out": 2,
-"title": "唐惟元疑心黑店"
+"title": "山店避雨店小二作怪"
 },
 "travel_result_401_501": {
 "chapter": "其他",
@@ -82465,7 +82465,7 @@
 "chapter": "其他",
 "lines": 3,
 "out": 0,
-"title": "隐士问路借宿"
+"title": "路遇隐士问路"
 },
 "travel_result_601_101": {
 "chapter": "其他",
@@ -82531,13 +82531,13 @@
 "chapter": "其他",
 "lines": 2,
 "out": 0,
-"title": "袭击峨嵋反遭收拾"
+"title": "袭击峨嵋人马"
 },
 "travel_result_601_901_02": {
 "chapter": "其他",
 "lines": 13,
 "out": 0,
-"title": "解无尘偷袭反被击倒"
+"title": "赵活解无尘交锋"
 },
 "travel_result_601_902": {
 "chapter": "其他",
@@ -82579,7 +82579,7 @@
 "chapter": "其他",
 "lines": 192,
 "out": 2,
-"title": "金乌上人轿前率众来袭"
+"title": "唐门崆峒道中相遇"
 },
 "travel_result_601_903_01": {
 "chapter": "其他",
@@ -82591,13 +82591,13 @@
 "chapter": "其他",
 "lines": 6,
 "out": 4,
-"title": "点苍派拦路挑衅"
+"title": "唐门点苍道中相遇"
 },
 "travel_result_601_904_01": {
 "chapter": "其他",
 "lines": 3,
 "out": 0,
-"title": "点苍高手命丧小剑"
+"title": "小剑迎战点苍高手"
 },
 "travel_result_601_904_02": {
 "chapter": "其他",
@@ -82621,7 +82621,7 @@
 "chapter": "其他",
 "lines": 42,
 "out": 0,
-"title": "福韫引荐觉醒禅师"
+"title": "唐门嵩山道中相遇"
 },
 "travel_result_S2501_01_501": {
 "chapter": "其他",
@@ -82651,19 +82651,19 @@
 "chapter": "其他",
 "lines": 2,
 "out": 0,
-"title": "一剑成全拦路女子"
+"title": "处置拦路女仇家"
 },
 "travel_result_S2501_01_902": {
 "chapter": "其他",
 "lines": 1,
 "out": 2,
-"title": "淫贼下药夏侯兰挡刀"
+"title": "淫贼下药赵活挡刀"
 },
 "travel_result_S2501_01_902_01": {
 "chapter": "其他",
 "lines": 5,
 "out": 0,
-"title": "夏侯兰怒杀淫贼"
+"title": "处置下药淫贼"
 },
 "travel_result_S2501_01_903": {
 "chapter": "其他",
@@ -82675,7 +82675,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 0,
-"title": "与挑战者握手言和"
+"title": "处置拦路倾慕者"
 },
 "travel_result_S2901_02_501": {
 "chapter": "其他",
@@ -82699,7 +82699,7 @@
 "chapter": "其他",
 "lines": 2,
 "out": 0,
-"title": "劝退锦香宫弟子"
+"title": "处置锦香宫弟子"
 },
 "travel_result_S2901_02_503": {
 "chapter": "其他",

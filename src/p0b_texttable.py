@@ -58,6 +58,7 @@ def main():
                 skipped_files["korean"] += 1
                 continue
             for line in s.splitlines():
+                line = line.lstrip("\ufeff")
                 m = KV.match(line)
                 if not m:
                     continue

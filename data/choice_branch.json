@@ -18604,12 +18604,12 @@
    ]
   }
  ],
- "ch4_9_3_8": [
+ "ch4_9_3_8_part_2": [
   {
    "var": "option_001",
    "choicevar": "choice_option_001",
-   "pos": 210,
-   "prompt": "……。",
+   "pos": 18,
+   "prompt": "",
    "options": [
     {
      "idx": 1,

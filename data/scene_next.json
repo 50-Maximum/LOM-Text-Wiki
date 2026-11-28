@@ -10632,7 +10632,7 @@
    "S2901_03_01_07_001": "S2901_03_01_07_001",
    "switch_003_result": "Lover_Girl_003_00",
    "switch_011_result": "S2900_02_02",
-   "switch_004_result": "Lover_Girl_003",
+   "switch_004_result": "Lover_Girl_006",
    "switch_005_result": "S_Beh_LE_40",
    "switch_006_result": "S2900_02_02",
    "switch_007_result": "S2901_03_01_07_001",
@@ -22191,10 +22191,10 @@
    "switch_005_result": "M20062_01",
    "switch_006_result": "M30028_01",
    "switch_007_result": "Ch_4_4_2_Break_006",
-   "switch_008_result": "M20026_01",
+   "switch_008_result": "M20062_01",
    "switch1_4_result": "Ch_4_4_2_Break_001",
    "switch1_5_result": "Ch_4_4_2_Break_002",
-   "switch_009_result": "M20026_01",
+   "switch_009_result": "M20062_01",
    "switch1_6_result": "Ch_4_4_2_Break_001",
    "switch1_7_result": "Lover_Sister_001",
    "switch1_8_result": "Lover_Sister_001",
@@ -22948,7 +22948,7 @@
   ],
   "labels": {
    "switch1_1_result": "Combat_Result_01",
-   "switch1_2_result": "S_Beh_LE_40"
+   "switch1_2_result": "S_Beh_GE_40"
   }
  },
  "ch4_6_5_1": {
@@ -26372,7 +26372,10 @@
    "switch_007_result": "Ch_5_6_1_001",
    "switch_008_result": "Ch_5_6_1_002",
    "switch_009_result": "S_Tra_LT_60",
+   "switch_033_result": "M50034_01",
    "switch_010_result": "Ch_5_6_1_003",
+   "switch_034_result": "Ch_5_6_1_003",
+   "switch_035_result": "S_Kar_GE_40",
    "switch_030_result": "Ch_5_6_1_013",
    "switch_013_result": "Ch_5_6_1_005",
    "switch_031_result": "S_Dis_GE_60",
@@ -27531,6 +27534,7 @@
    "switch_014_result": "M50015_00",
    "switch_015_result": "M50047_00",
    "switch_016_result": "M50015_00",
+   "switch_020_result": "M50015_00",
    "switch_017_result": "M50047_00",
    "switch_018_result": "Ch_5_6_8_2_002",
    "switch_019_result": "M50015_00"
@@ -29391,7 +29395,7 @@
    "switch_044_result": "S_Beh_GE_60",
    "switch_077_result": "A00001_00",
    "switch_045_result": "Ch_6_5_2_Break_01_016",
-   "switch_046_result": "M60005_01",
+   "switch_046_result": "Ch_6_5_2_Break_01_024",
    "switch_047_result": "Ch_6_5_2_Break_01_017",
    "switch_048_result": "S_Dis_LT_60",
    "switch_049_result": "M40049_01",
@@ -34155,7 +34159,7 @@
    "switch_067_result": "S_Dis_GE_60",
    "switch_068_result": "M50015_00",
    "switch_069_result": "Ch_8_1_1_2_009",
-   "switch_070_result": "Ch_8_1_1_2_010"
+   "switch_070_result": "S_Kar_GE_60"
   }
  },
  "ch8_1_1_2_1": {
@@ -37228,7 +37232,7 @@
    }
   ],
   "labels": {
-   "switch_001_result": "M80078_01",
+   "switch_001_result": "Ch_8_4_12_002",
    "switch_002_result": "S_Kar_GE_60",
    "switch_003_result": "S_Kar_LT_40",
    "switch_004_result": "Ch_8_4_12_001",
@@ -38344,10 +38348,13 @@
    "switch_035_result": "G11000_00",
    "switch_036_result": "Ch_8_7_2_1_008",
    "switch_056_result": "G11000_00",
+   "switch_072_result": "M30026_01",
    "switch_038_result": "G11000_00",
    "switch_059_result": "Ch_8_7_2_1_011",
+   "switch_073_result": "M30026_01",
    "switch_066_result": "M60091_01",
    "switch_067_result": "M60091_01",
+   "switch_074_result": "M30026_01",
    "switch_040_result": "M30026_01",
    "switch_068_result": "M80032_01",
    "switch_041_result": "S_Beh_GE_60",
@@ -38804,7 +38811,9 @@
    }
   ],
   "labels": {
-   "switch_002_result": "E11000_01",
+   "switch_002_result": "Craft_Work_506_001",
+   "switch_003_result": "E12003_01",
+   "switch_004_result": "E12003_01",
    "switch_001_result": "E11000_00"
   }
  },
@@ -38858,6 +38867,7 @@
    }
   ],
   "labels": {
+   "switch_003_result": "E10006_00",
    "switch_002_result": "E10001_00",
    "switch_001_result": "E11000_00"
   }
@@ -38984,7 +38994,10 @@
     "kind": "ChangeScene"
    }
   ],
-  "labels": {}
+  "labels": {
+   "switch_001_result": "E12001_01",
+   "switch_002_result": "E10003_00"
+  }
  },
  "door_02_505": {
   "next": null,
@@ -40842,7 +40855,7 @@
   ],
   "labels": {
    "switch_001_result": "E10003_00",
-   "switch_002_result": "E10000_00",
+   "switch_002_result": "Meet_Option_103_01_002",
    "switch_008_result": "E10003_00",
    "switch_003_result": "S_Kar_LE_40",
    "switch_004_result": "S_Beh_GE_60",
@@ -44125,7 +44138,7 @@
    "switch_004_result": "E12002_01",
    "switch_005_result": "E12003_01",
    "switch_006_result": "E12004_01",
-   "switch_007_result": "E12005_01"
+   "switch_007_result": "Girl4_Check_001"
   }
  },
  "spa_free_201": {
@@ -46519,7 +46532,9 @@
   ],
   "labels": {
    "switch_001_result": "M60010_01",
-   "switch_002_result": "Travel_601_904_001"
+   "switch_002_result": "Travel_601_904_001",
+   "switch_003_result": "M10001_01",
+   "switch_004_result": "E14000_00"
   }
  },
  "travel_result_601_905": {
